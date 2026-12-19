@@ -1,0 +1,20 @@
+# ملفات البيئة والأسرار
+.env
+.env.*
+*.env
+secrets.*
+*.secret
+*.secrets
+*.pem
+*.key
+credentials*.json
+
+# الحزم
+node_modules/
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
+
+# ملفات السجل
+*.log
