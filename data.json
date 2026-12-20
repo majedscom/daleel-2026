@@ -1,17 +1,17 @@
 {
   "top": [
-    "https://www.booking.com",
-    "https://www.youtube.com",
-    "https://mail.google.com",
-    "https://www.saudia.com",
-    "https://www.absher.sa/wps/portal/individuals",
-    "https://www.amazon.sa",
-    "https://chatgpt.com",
-    "https://claude.ai",
-    "https://gemini.google.com",
-    "https://madrasati.sa",
-    "https://www.alrajhibank.com.sa",
-    "https://noor.moe.gov.sa"
+    {"url": "https://www.booking.com", "short": "Booking"},
+    {"url": "https://www.youtube.com", "short": "YouTube"},
+    {"url": "https://mail.google.com", "short": "Gmail"},
+    {"url": "https://www.saudia.com", "short": "السعودية"},
+    {"url": "https://www.absher.sa/wps/portal/individuals", "short": "أبشر"},
+    {"url": "https://www.amazon.sa", "short": "أمازون"},
+    {"url": "https://chatgpt.com", "short": "ChatGPT"},
+    {"url": "https://claude.ai", "short": "Claude"},
+    {"url": "https://gemini.google.com", "short": "Gemini"},
+    {"url": "https://madrasati.sa", "short": "مدرستي"},
+    {"url": "https://www.alrajhibank.com.sa", "short": "الراجحي"},
+    {"url": "https://noor.moe.gov.sa", "short": "نظام نور"}
   ],
   "sections": [
     {
@@ -829,6 +829,7 @@
       "sites": [
         {
           "name": "السعودية للطاقة (الكهرباء)",
+          "short": "الكهرباء",
           "url": "https://www.se.com.sa"
         },
         {

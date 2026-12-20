@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ماجد | دليل المواقع</title>
+<link rel="stylesheet" href="fonts/tajawal.css">
+<style>
+:root{
+  --bg:#F6F4EE; --card:#FFFFFF; --text:#142420; --muted:#5F6B64;
+  --border:#D5D8D0; --border-soft:#E6E8E1; --main:#23766F; --main-dark:#1A5C56;
+  --main-soft:#E3EFED; --head:#23766F; --head-text:#FFFFFF; --pill:#ECEDE6; --pill-text:#3E4A44;
+  --radius:14px;
+}
+[data-theme="dark"]{
+  --bg:#121816; --card:#1B2321; --text:#E8EEEB; --muted:#9AA8A2;
+  --border:#34433F; --border-soft:#3A4A46; --main:#3FA399; --main-dark:#2E8A80;
+  --main-soft:#1F3532; --head:#1E4D48; --head-text:#E8EEEB; --pill:#26302D; --pill-text:#C9D3CF;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font-family:Tajawal,system-ui,sans-serif;background:var(--bg);color:var(--text);font-size:16px;line-height:1.5}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 16px}
+.ico{display:inline-block;width:1em;height:1em;flex-shrink:0;background:currentColor;-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat}
+header{background:var(--head);color:var(--head-text)}
+.hbar{display:flex;align-items:center;gap:16px;padding:12px 16px;flex-wrap:wrap}
+.logo{font-size:24px;font-weight:700;letter-spacing:0}
+.search{position:relative;flex:1;min-width:240px;display:flex;gap:6px}
+.search input{flex:1;min-width:0;font-family:inherit;font-size:15px;padding:9px 14px;border:1px solid var(--border);border-radius:10px;background:var(--card);color:var(--text)}
+.search button{font-family:inherit;font-size:15px;padding:9px 18px;border:0;border-radius:10px;background:#142420;color:#fff;cursor:pointer}
+[data-theme="dark"] .search button{background:var(--main)}
+.sugg{position:absolute;top:100%;right:0;left:0;margin-top:4px;background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:10px;list-style:none;padding:4px;display:none;z-index:10;max-height:320px;overflow:auto}
+.sugg li a{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:8px}
+.sugg li a:hover,.sugg li a:focus{background:var(--main-soft)}
+.sugg .sec{color:var(--muted);font-size:13px;margin-inline-start:auto}
+.sugg .none{padding:8px 10px;color:var(--muted)}
+.info{display:flex;gap:14px;align-items:center}
+.tm{font-size:30px;font-weight:700;line-height:1;white-space:nowrap}
+.tm{direction:rtl;display:flex;align-items:baseline}
+#time{direction:ltr;unicode-bidi:isolate}
+.tm small{font-size:20px;font-weight:700;margin-inline-start:4px}
+.dt #hijri{font-size:17px}
+.dt #greg{direction:ltr;text-align:right}
+.dt{display:flex;flex-direction:column;line-height:1.35;font-size:15px;font-weight:700;white-space:nowrap}
+.wt{display:flex;flex-direction:column;line-height:1.35;min-width:0}
+.wl{font-size:15px}
+.wr{display:flex;flex-wrap:wrap;align-items:center;column-gap:6px;font-size:17px;font-weight:700}
+.wr .ico{font-size:20px}
+/* فاصل بين الطقس والتاريخ (يختفي مع الطقس)، وبين التاريخ والساعة */
+.wt:not([hidden])+.dt,.info .tm{padding-inline-start:14px;border-inline-start:1px solid rgba(255,255,255,.35)}
+.theme{background:transparent;border:1px solid rgba(255,255,255,.5);color:var(--head-text);border-radius:10px;width:38px;height:38px;font-size:18px;cursor:pointer}
+main{padding:20px 0 30px}
+h2{font-size:18px;font-weight:700;margin:6px 0 12px}
+.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-bottom:24px}
+.tile{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:10px;font-size:15px;font-weight:500}
+.tile:hover,.tile:focus{border-color:var(--main)}
+.sep{border:0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);height:4px;margin:0 0 24px}
+.toph{text-align:center}
+.top .tiles{margin-bottom:0}
+.top{margin:18px 0 24px}
+.top-c .toph{display:flex;align-items:center;gap:12px}
+.top-c .toph::before,.top-c .toph::after{content:"";flex:1;border-top:1px solid var(--border-soft)}
+.top-c .toph span{background:var(--main-soft);color:var(--main-dark);padding:4px 20px;border-radius:16px}
+[data-theme="dark"] .top-c .toph span{color:#8FD3CA}
+[data-theme="dark"] .top-c .toph::before,[data-theme="dark"] .top-c .toph::after{border-color:#2A3532}
+.fav{width:20px;height:20px;border-radius:5px;flex-shrink:0;background:var(--main-soft)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:14px}
+.chead{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.cic{width:30px;height:30px;border-radius:8px;background:var(--main-soft);color:var(--main);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.chead h3{font-size:17px;font-weight:700;margin:0;flex:1}
+.links{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:38px;align-content:start;gap:6px;min-height:calc(5 * 38px + 4 * 6px)}
+.link{display:flex;align-items:center;gap:7px;border:1px solid var(--border-soft);border-radius:9px;padding:6px 8px;font-size:14px;font-weight:500;height:38px;min-width:0}
+.link span,.tile span{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.fl{display:inline-flex;align-items:center;justify-content:center;color:var(--main);font-size:11px;font-weight:700}
+.link:hover,.link:focus{border-color:var(--main);background:var(--main-soft)}
+.link .fav{width:16px;height:16px;border-radius:4px}
+.pager{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px;padding-top:10px;border-top:1px solid var(--border-soft);color:var(--muted);font-size:13px}
+.nums{display:flex;gap:5px}
+.nums button{font-family:inherit;min-width:28px;height:28px;border:0;border-radius:7px;background:var(--pill);color:var(--pill-text);font-size:13px;font-weight:500;cursor:pointer}
+.nums button[aria-current="true"]{background:var(--main);color:#fff}
+footer{color:var(--muted);font-size:14px;padding:22px 16px 26px;text-align:center}
+footer a{margin:0 8px;display:inline-block;padding:3px 0}
+.stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:30px 0 14px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:8px 16px;display:flex;align-items:center;gap:8px;font-size:14px}
+.stat b{font-size:18px;color:var(--main);font-weight:700}
+.stat i{color:var(--main);font-size:18px}
+.stat .sh{display:none}
+.flinks{border-top:1px solid var(--border-soft);padding-top:12px;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px}
+.flinks a{margin:0}
+:focus-visible{outline:2px solid var(--main);outline-offset:2px}
+.ai{background:var(--card);border:1.5px solid var(--main);border-radius:14px;padding:14px;margin-bottom:24px}
+.aih{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.aih h3{margin:0;font-size:17px;font-weight:700;flex:1}
+.ailink{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--border-soft);border-radius:8px;padding:4px 9px;font-size:14px;font-weight:500;height:30px;white-space:nowrap}
+.ailink:hover,.ailink:focus{border-color:var(--main);background:var(--main-soft)}
+.ailink .fav{width:16px;height:16px;border-radius:4px}
+.airow{display:flex;align-items:flex-start;gap:12px;padding:8px 0;border-top:1px solid var(--border-soft)}
+.aih+.airow{border-top:0}
+.airow .lb{flex:0 0 118px;background:var(--main-soft);color:var(--main);font-weight:700;border-radius:8px;padding:4px 8px;text-align:center;font-size:14px;height:30px;line-height:22px}
+.airow .ls{flex:1;display:flex;flex-wrap:wrap;gap:6px 8px;max-height:30px;overflow:hidden;min-width:0}
+.airow.open .ls{max-height:none}
+.more,.allbtn{flex-shrink:0;background:none;border:0;color:var(--main);font-weight:700;font-family:inherit;cursor:pointer;font-size:14px;padding:5px 4px}
+.allbtn{display:none;width:100%;border-top:1px solid var(--border-soft);margin-top:4px;padding-top:10px}
+.error{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px;text-align:center}
+@media (max-width:600px){
+  .airow{flex-direction:column;gap:6px}.airow .lb{flex:none;align-self:flex-start;min-width:110px}
+  .airow .ls{max-height:66px;width:100%}.airow .more{align-self:flex-start;padding-top:0}
+  .rows.col .airow:nth-of-type(n+5){display:none}.rows .allbtn{display:block}
+}
+@media (max-width:1100px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:760px){.cards{grid-template-columns:1fr}.wl{font-size:14px}.wr{font-size:16px}.wr .ico{font-size:18px}}
+@media (max-width:600px){
+  .hbar{gap:10px}.logo{font-size:21px;flex:1}.search{order:3;flex-basis:100%}
+  .info{order:4;flex-basis:100%;justify-content:space-between;gap:8px}.tm{font-size:26px}.dt{font-size:14px}.dt #hijri{font-size:16px}.wt:not([hidden])+.dt,.info .tm{padding-inline-start:8px}
+  .cards{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .tile{flex-direction:column;justify-content:center;text-align:center;font-size:13px;padding:8px 4px;gap:4px}
+  .nums button{min-width:36px;height:36px;font-size:14px}
+  .stats{flex-direction:column;align-items:stretch}.stat{justify-content:center}.stat .lg{display:none}.stat .sh{display:inline}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#">ماجد</a>
+    <div class="search" role="search">
+      <input id="q" type="search" placeholder="ابحث عن موقع في الدليل" aria-label="ابحث عن موقع" autocomplete="off">
+      <button id="qb" type="button">بحث</button>
+      <ul class="sugg" id="sugg"></ul>
+    </div>
+    <div class="info" aria-live="polite">
+      <div class="wt" id="weather" hidden><span class="wl">الطقس</span><div class="wr"><i id="wIcon" class="ico" aria-hidden="true"></i><b id="wTemp"></b><span id="wText"></span></div></div>
+      <div class="dt"><span id="hijri"></span><span id="greg"></span></div>
+      <div class="tm"><span id="time"></span><small id="ampm"></small></div>
+    </div>
+    <button class="theme" id="theme" type="button" aria-label="الوضع الليلي">☾</button>
+  </div>
+</header>
+<main class="wrap">
+  <p class="error" id="error" role="alert" hidden>تعذّر تحميل بيانات الدليل. حدّث الصفحة وحاول مرة أخرى.</p>
+  <section class="top top-c"><h2 class="toph"><span>الأكثر زيارة</span></h2>
+  <div class="tiles" id="tiles"></div></section>
+  <hr class="sep">
+  <div class="cards" id="cards"></div>
+</main>
+<footer class="wrap">
+  <div class="stats">
+    <div class="stat" id="visits" hidden><i class="ico" style="-webkit-mask-image:url(icons/ui/eye.svg);mask-image:url(icons/ui/eye.svg)" aria-hidden="true"></i><span class="lg">إجمالي الزيارات منذ الإطلاق</span><span class="sh">إجمالي الزيارات</span> <b id="visitsN"></b></div>
+    <div class="stat"><i class="ico" style="-webkit-mask-image:url(icons/ui/link.svg);mask-image:url(icons/ui/link.svg)" aria-hidden="true"></i><span class="lg">عدد المواقع في الدليل</span><span class="sh">عدد المواقع</span> <b id="sitesN"></b></div>
+  </div>
+  <div class="flinks"><a href="#">تواصل معنا</a><a href="#">أبلغ عن رابط لا يعمل</a><a href="#">سياسة الخصوصية</a><a href="#">إخلاء المسؤولية</a></div>
+  <div style="margin-top:6px;font-size:12px">الشعارات والأسماء ملك لأصحابها، والدليل لا يتبع أي جهة منها.</div>
+</footer>
+<script>
+const PER=10;
+const all=[];
+const $=id=>document.getElementById(id);
+const el=(tag,attrs={},text)=>{const e=document.createElement(tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;return e};
+const host=u=>{try{return new URL(u).hostname}catch(e){return ""}};
+function setIcon(i,name){const v=`url("icons/ui/${name}.svg")`;i.style.webkitMaskImage=v;i.style.maskImage=v}
+function iconEl(cls){const i=el("i",{class:"ico"});setIcon(i,cls.replace(/^ti-/,""));return i}
+
+// شعار الموقع من icons/sites، وإن لم يوجد يظهر أول حرف من اسمه
+function favEl(s,label){
+  const i=el("img",{class:"fav",src:`icons/sites/${host(s.url)}.png`,alt:"",loading:"lazy"});
+  i.onerror=()=>i.replaceWith(el("span",{class:"fav fl","aria-hidden":"true"},label.trim().charAt(0)));
+  return i;
+}
+function linkEl(s,cls,label=s.short||s.name){
+  const a=el("a",{class:cls,href:s.url,target:"_blank",rel:"noopener",title:s.note?`${s.name}: ${s.note}`:s.name});
+  a.append(favEl(s,label),el("span",{},label));
+  return a;
+}
+
+function renderCard(sec){
+  const card=el("section",{class:"card"});
+  const h=el("div",{class:"chead"});const ic=el("span",{class:"cic","aria-hidden":"true"});ic.append(iconEl(sec.icon));h.append(ic,el("h3",{},sec.title));card.append(h);
+  const links=el("div",{class:"links"});card.append(links);
+  const pages=Math.ceil(sec.sites.length/PER);
+  const pager=el("div",{class:"pager"});pager.append(el("span",{},`إجمالي الروابط: ${sec.sites.length}`));
+  const nums=el("div",{class:"nums"});
+  function show(p){links.replaceChildren(...sec.sites.slice(p*PER,p*PER+PER).map(s=>linkEl(s,"link")));nums.querySelectorAll("button").forEach((b,i)=>b.setAttribute("aria-current",i===p?"true":"false"))}
+  if(pages>1){for(let i=0;i<pages;i++){const b=el("button",{type:"button","aria-label":`الصفحة ${i+1}`},String(i+1));b.onclick=()=>show(i);nums.append(b)}}
+  pager.append(nums);card.append(pager);$("cards").append(card);show(0);
+}
+
+// زر "المزيد" يظهر فقط للصف الذي لا تتسع روابطه
+function fitMore(){document.querySelectorAll(".airow").forEach(r=>{const ls=r.querySelector(".ls"),m=r.querySelector(".more");if(r.classList.contains("open")){m.hidden=false;return}m.hidden=!(ls.scrollHeight>ls.clientHeight+2)})}
+
+// القسم الذي فيه groups يُعرض صفوفاً فوق البطاقات
+function renderRows(sec){
+  const box=el("section",{class:"ai rows col"});
+  const h=el("div",{class:"aih"});const ic=el("span",{class:"cic","aria-hidden":"true"});ic.append(iconEl(sec.icon));h.append(ic,el("h3",{},sec.title));box.append(h);
+  sec.groups.forEach(g=>{
+    const r=el("div",{class:"airow"}),ls=el("div",{class:"ls"});
+    g.sites.forEach(s=>ls.append(linkEl(s,"ailink")));
+    const m=el("button",{class:"more",type:"button"},"المزيد");
+    m.onclick=()=>{const o=r.classList.toggle("open");m.textContent=o?"أقل":"المزيد"};
+    r.append(el("span",{class:"lb"},g.title),ls,m);box.append(r);
+  });
+  const label="بقية التصنيفات";
+  const b=el("button",{class:"allbtn",type:"button"},label);
+  b.onclick=()=>{const c=box.classList.toggle("col");b.textContent=c?label:"إخفاء";if(!c)fitMore()};
+  const total=el("div",{class:"pager"});total.append(el("span",{},`إجمالي الروابط: ${sec.groups.reduce((n,g)=>n+g.sites.length,0)}`));
+  box.append(b,total);
+  $("cards").before(box);
+}
+
+function render(data){
+  const sitesOf=sec=>sec.groups?sec.groups.flatMap(g=>g.sites):sec.sites;
+  // ترتيب البحث: أقسام البطاقات أولاً ثم أقسام الصفوف
+  [...data.sections.filter(s=>!s.groups),...data.sections.filter(s=>s.groups)]
+    .forEach(sec=>sitesOf(sec).forEach(s=>all.push({...s,sec:sec.title})));
+  $("sitesN").textContent=all.length.toLocaleString("en-US");
+  data.top.forEach(t=>{const s=all.find(x=>x.url===t.url);if(s)$("tiles").append(linkEl(s,"tile",t.short))});
+  data.sections.forEach(sec=>sec.groups?renderRows(sec):renderCard(sec));
+  fitMore();addEventListener("resize",fitMore);
+  document.fonts.ready.then(fitMore);
+}
+
+fetch("data.json")
+  .then(r=>{if(!r.ok)throw new Error(`data.json: ${r.status}`);return r.json()})
+  .then(render)
+  .catch(e=>{console.error(e);$("error").hidden=false});
+
+const q=$("q"),sugg=$("sugg");
+function norm(t){return t.toLowerCase().replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي")}
+function search(){const v=norm(q.value.trim());sugg.replaceChildren();if(!v||!all.length){sugg.style.display="none";return}
+  const seen=new Set();const r=all.filter(s=>(norm(s.name).includes(v)||norm(s.short||"").includes(v))&&!seen.has(s.url)&&seen.add(s.url)).slice(0,8);
+  if(!r.length){sugg.append(el("li",{class:"none"},"لا يوجد موقع بهذا الاسم في الدليل"))}
+  r.forEach(s=>{const li=el("li");const a=linkEl(s,"");a.append(el("span",{class:"sec"},s.sec));li.append(a);sugg.append(li)});
+  sugg.style.display="block"}
+q.addEventListener("input",search);$("qb").onclick=search;
+document.addEventListener("click",e=>{if(!e.target.closest(".search"))sugg.style.display="none"});
+
+function clock(){const d=new Date();
+  const tp=new Intl.DateTimeFormat("en-US",{hour:"numeric",minute:"2-digit",hour12:true}).formatToParts(d);
+  $("time").textContent=tp.filter(p=>p.type!=="dayPeriod").map(p=>p.value).join("").trim();
+  $("ampm").textContent=(tp.find(p=>p.type==="dayPeriod")||{}).value||"";
+  $("greg").textContent=d.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+  $("hijri").textContent=new Intl.DateTimeFormat("ar-SA-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric"}).format(d)}
+clock();setInterval(clock,30000);
+
+const W={0:["صحو","sun"],1:["صحو غالباً","sun"],2:["غائم جزئياً","cloud"],3:["غائم","cloud"],45:["ضباب","mist"],48:["ضباب","mist"],51:["رذاذ","cloud-rain"],53:["رذاذ","cloud-rain"],55:["رذاذ","cloud-rain"],61:["مطر","cloud-rain"],63:["مطر","cloud-rain"],65:["مطر غزير","cloud-rain"],80:["زخات مطر","cloud-rain"],81:["زخات مطر","cloud-rain"],82:["زخات مطر","cloud-rain"],95:["عاصفة رعدية","cloud-storm"]};
+if(navigator.geolocation){navigator.geolocation.getCurrentPosition(p=>{
+  fetch(`https://api.open-meteo.com/v1/forecast?latitude=${p.coords.latitude.toFixed(2)}&longitude=${p.coords.longitude.toFixed(2)}&current=temperature_2m,weather_code`)
+  .then(r=>r.json()).then(j=>{const c=j.current;if(!c)return;const k=W[c.weather_code]||["","temperature"];$("wTemp").textContent=`${Math.round(c.temperature_2m)}°`;$("wText").textContent=k[0];setIcon($("wIcon"),k[1]);$("weather").hidden=false}).catch(()=>{})
+},()=>{},{timeout:8000})}
+
+const th=$("theme");
+function setTheme(t){document.documentElement.dataset.theme=t;th.textContent=t==="dark"?"☀":"☾";try{localStorage.setItem("theme",t)}catch(e){}}
+try{const s=localStorage.getItem("theme");if(s)setTheme(s)}catch(e){}
+th.onclick=()=>setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
+</script>
+</body>
+</html>
