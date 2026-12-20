@@ -1,0 +1,1567 @@
+{
+  "top": [
+    "https://www.booking.com",
+    "https://www.youtube.com",
+    "https://mail.google.com",
+    "https://www.saudia.com",
+    "https://www.absher.sa/wps/portal/individuals",
+    "https://www.amazon.sa",
+    "https://chatgpt.com",
+    "https://claude.ai",
+    "https://gemini.google.com",
+    "https://madrasati.sa",
+    "https://www.alrajhibank.com.sa",
+    "https://noor.moe.gov.sa"
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "منصات وأدوات الذكاء الاصطناعي AI",
+      "icon": "ti-sparkles",
+      "groups": [
+        {
+          "title": "محادثة",
+          "sites": [
+            {
+              "name": "ChatGPT",
+              "url": "https://chatgpt.com"
+            },
+            {
+              "name": "Claude",
+              "url": "https://claude.ai"
+            },
+            {
+              "name": "Gemini",
+              "url": "https://gemini.google.com"
+            },
+            {
+              "name": "Microsoft Copilot",
+              "short": "Copilot",
+              "url": "https://copilot.microsoft.com"
+            },
+            {
+              "name": "Grok",
+              "url": "https://grok.com"
+            },
+            {
+              "name": "DeepSeek",
+              "url": "https://chat.deepseek.com"
+            },
+            {
+              "name": "Meta AI",
+              "url": "https://www.meta.ai"
+            },
+            {
+              "name": "Le Chat (Mistral)",
+              "short": "Le Chat",
+              "url": "https://chat.mistral.ai"
+            },
+            {
+              "name": "Kimi",
+              "url": "https://www.kimi.ai",
+              "note": "قوي في الملفات الطويلة"
+            },
+            {
+              "name": "Qwen",
+              "url": "https://qwen.ai",
+              "note": "من Alibaba، ويدعم العربية جيداً"
+            },
+            {
+              "name": "GLM",
+              "url": "https://chat.z.ai",
+              "note": "من Z.ai"
+            },
+            {
+              "name": "Poe",
+              "url": "https://poe.com",
+              "note": "نماذج كثيرة في مكان واحد"
+            }
+          ]
+        },
+        {
+          "title": "بحث",
+          "sites": [
+            {
+              "name": "Perplexity",
+              "url": "https://www.perplexity.ai",
+              "note": "بحث بإجابات ومصادر"
+            },
+            {
+              "name": "NotebookLM",
+              "url": "https://notebooklm.google.com",
+              "note": "تلخيص ملفاتك وسؤالها"
+            },
+            {
+              "name": "Consensus",
+              "url": "https://consensus.app",
+              "note": "أبحاث علمية"
+            },
+            {
+              "name": "Elicit",
+              "url": "https://elicit.com",
+              "note": "أبحاث علمية"
+            }
+          ]
+        },
+        {
+          "title": "وكلاء",
+          "sites": [
+            {
+              "name": "Manus",
+              "url": "https://manus.im",
+              "note": "وكيل ينفذ مهام كاملة بنفسه"
+            },
+            {
+              "name": "Genspark",
+              "url": "https://www.genspark.ai",
+              "note": "وكيل بحث يصنع صفحات وعروضاً"
+            }
+          ]
+        },
+        {
+          "title": "صور",
+          "sites": [
+            {
+              "name": "Midjourney",
+              "url": "https://www.midjourney.com"
+            },
+            {
+              "name": "Leonardo",
+              "url": "https://leonardo.ai"
+            },
+            {
+              "name": "Ideogram",
+              "url": "https://ideogram.ai",
+              "note": "ممتاز للنصوص داخل الصور"
+            },
+            {
+              "name": "Adobe Firefly",
+              "url": "https://firefly.adobe.com"
+            },
+            {
+              "name": "Krea",
+              "url": "https://www.krea.ai"
+            },
+            {
+              "name": "Recraft",
+              "url": "https://www.recraft.ai",
+              "note": "صور وشعارات ورسوم متجهة"
+            }
+          ]
+        },
+        {
+          "title": "فيديو",
+          "sites": [
+            {
+              "name": "Runway",
+              "url": "https://runwayml.com"
+            },
+            {
+              "name": "Sora (OpenAI)",
+              "short": "Sora",
+              "url": "https://sora.com"
+            },
+            {
+              "name": "Google Flow (Veo)",
+              "short": "Google Flow",
+              "url": "https://labs.google/flow"
+            },
+            {
+              "name": "Kling",
+              "url": "https://klingai.com"
+            },
+            {
+              "name": "Pika",
+              "url": "https://pika.art"
+            },
+            {
+              "name": "HeyGen",
+              "url": "https://www.heygen.com",
+              "note": "أفاتار متحدث"
+            },
+            {
+              "name": "Synthesia",
+              "url": "https://www.synthesia.io",
+              "note": "أفاتار متحدث"
+            },
+            {
+              "name": "CapCut",
+              "url": "https://www.capcut.com",
+              "note": "مونتاج"
+            },
+            {
+              "name": "Luma",
+              "url": "https://lumalabs.ai",
+              "note": "توليد فيديو (Dream Machine)"
+            }
+          ]
+        },
+        {
+          "title": "صوت وموسيقى",
+          "sites": [
+            {
+              "name": "ElevenLabs",
+              "url": "https://elevenlabs.io",
+              "note": "تحويل النص لصوت ودبلجة"
+            },
+            {
+              "name": "Suno",
+              "url": "https://suno.com",
+              "note": "توليد أغانٍ وموسيقى"
+            },
+            {
+              "name": "Udio",
+              "url": "https://www.udio.com",
+              "note": "توليد موسيقى"
+            }
+          ]
+        },
+        {
+          "title": "برمجة ومواقع",
+          "sites": [
+            {
+              "name": "Cursor",
+              "url": "https://cursor.com"
+            },
+            {
+              "name": "GitHub Copilot",
+              "url": "https://github.com/features/copilot"
+            },
+            {
+              "name": "Lovable",
+              "url": "https://lovable.dev",
+              "note": "بناء مواقع بالوصف"
+            },
+            {
+              "name": "Bolt",
+              "url": "https://bolt.new"
+            },
+            {
+              "name": "Replit",
+              "url": "https://replit.com"
+            },
+            {
+              "name": "v0 (Vercel)",
+              "short": "v0",
+              "url": "https://v0.app"
+            },
+            {
+              "name": "OpenRouter",
+              "url": "https://openrouter.ai",
+              "note": "للمطورين: مئات النماذج بمفتاح واحد"
+            },
+            {
+              "name": "Ollama",
+              "url": "https://ollama.com",
+              "note": "تشغيل النماذج على جهازك، ويحتاج تثبيت"
+            }
+          ]
+        },
+        {
+          "title": "عروض وتصميم",
+          "sites": [
+            {
+              "name": "Gamma",
+              "url": "https://gamma.app"
+            },
+            {
+              "name": "Canva",
+              "url": "https://www.canva.com"
+            },
+            {
+              "name": "Napkin",
+              "url": "https://www.napkin.ai",
+              "note": "رسوم توضيحية من النص"
+            }
+          ]
+        },
+        {
+          "title": "كتابة وإنتاجية",
+          "sites": [
+            {
+              "name": "DeepL",
+              "url": "https://www.deepl.com",
+              "note": "ترجمة"
+            },
+            {
+              "name": "Grammarly",
+              "url": "https://www.grammarly.com",
+              "note": "تدقيق إنجليزي"
+            },
+            {
+              "name": "Otter",
+              "url": "https://otter.ai",
+              "note": "تفريغ الاجتماعات"
+            },
+            {
+              "name": "Notion AI",
+              "url": "https://www.notion.com/product/ai"
+            }
+          ]
+        },
+        {
+          "title": "الأتمتة",
+          "sites": [
+            {
+              "name": "Zapier",
+              "url": "https://zapier.com",
+              "note": "الأشهر والأسهل، يربط آلاف التطبيقات ببعض بدون برمجة"
+            },
+            {
+              "name": "Make",
+              "url": "https://www.make.com",
+              "note": "يشبه Zapier، بس بمخطط بصري، وغالبًا أرخص"
+            },
+            {
+              "name": "n8n",
+              "url": "https://n8n.io",
+              "note": "مفتوح المصدر، تقدر تثبّته على سيرفرك مجانًا، ويناسب المطورين"
+            },
+            {
+              "name": "Power Automate",
+              "url": "https://powerautomate.microsoft.com",
+              "note": "من مايكروسوفت، يناسب اللي يستخدمون Office وOutlook"
+            },
+            {
+              "name": "IFTTT",
+              "url": "https://ifttt.com",
+              "note": "بسيط، لأتمتة الأشياء الشخصية والأجهزة الذكية"
+            },
+            {
+              "name": "Pipedream",
+              "url": "https://pipedream.com",
+              "note": "للمطورين، تكتب فيه كود داخل خطوات الأتمتة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gov-individuals",
+      "title": "حكومية للأفراد",
+      "icon": "ti-id",
+      "sites": [
+        {
+          "name": "أبشر",
+          "url": "https://www.absher.sa/wps/portal/individuals"
+        },
+        {
+          "name": "وزارة الداخلية",
+          "url": "https://www.moi.gov.sa"
+        },
+        {
+          "name": "النفاذ الوطني الموحد (نفاذ)",
+          "short": "نفاذ",
+          "url": "https://www.iam.gov.sa"
+        },
+        {
+          "name": "توكلنا",
+          "url": "https://tawakkalna.sdaia.gov.sa"
+        },
+        {
+          "name": "ناجز",
+          "url": "https://najiz.sa"
+        },
+        {
+          "name": "حساب المواطن",
+          "url": "https://ca.gov.sa"
+        },
+        {
+          "name": "صحتي (وزارة الصحة)",
+          "short": "صحتي",
+          "url": "https://www.moh.gov.sa"
+        },
+        {
+          "name": "التأمينات الاجتماعية",
+          "short": "التأمينات",
+          "url": "https://www.gosi.gov.sa"
+        },
+        {
+          "name": "جدارات",
+          "url": "https://jadarat.sa"
+        },
+        {
+          "name": "سكني",
+          "url": "https://sakani.sa"
+        },
+        {
+          "name": "هيئة تقويم التعليم (قياس)",
+          "short": "قياس",
+          "url": "https://www.etec.gov.sa"
+        },
+        {
+          "name": "مساند",
+          "url": "https://musaned.com.sa"
+        }
+      ]
+    },
+    {
+      "id": "business-owners",
+      "title": "أصحاب المنشآت",
+      "icon": "ti-users",
+      "sites": [
+        {
+          "name": "قوى",
+          "url": "https://qiwa.sa"
+        },
+        {
+          "name": "مدد",
+          "url": "https://mudad.com.sa"
+        },
+        {
+          "name": "التأمينات الاجتماعية",
+          "short": "التأمينات",
+          "url": "https://www.gosi.gov.sa"
+        },
+        {
+          "name": "مقيم",
+          "url": "https://muqeem.sa"
+        },
+        {
+          "name": "أبشر أعمال",
+          "url": "https://www.absher.sa/wps/portal/business"
+        },
+        {
+          "name": "وزارة الموارد البشرية",
+          "short": "الموارد البشرية",
+          "url": "https://hrsd.gov.sa"
+        },
+        {
+          "name": "منشآت",
+          "url": "https://monshaat.gov.sa"
+        },
+        {
+          "name": "كفالة",
+          "url": "https://kafalah.gov.sa"
+        },
+        {
+          "name": "بنك التنمية الاجتماعية",
+          "short": "بنك التنمية",
+          "url": "https://www.sdb.gov.sa"
+        },
+        {
+          "name": "هدف",
+          "url": "https://www.hrdf.org.sa"
+        },
+        {
+          "name": "اعتماد",
+          "url": "https://etimad.sa"
+        },
+        {
+          "name": "ناجز",
+          "url": "https://najiz.sa"
+        },
+        {
+          "name": "العنوان الوطني (سبل)",
+          "short": "العنوان الوطني",
+          "url": "https://splonline.com.sa"
+        },
+        {
+          "name": "سلة Salla",
+          "url": "https://salla.sa",
+          "note": "إنشاء متجر إلكتروني"
+        },
+        {
+          "name": "زد Zid",
+          "url": "https://zid.sa",
+          "note": "إنشاء متجر إلكتروني"
+        },
+        {
+          "name": "قيود Qoyod",
+          "url": "https://www.qoyod.com",
+          "note": "محاسبة متوافقة مع الفوترة الإلكترونية"
+        },
+        {
+          "name": "دفترة Daftra",
+          "url": "https://www.daftra.com",
+          "note": "محاسبة وفواتير وإدارة"
+        },
+        {
+          "name": "مجلس الضمان الصحي",
+          "short": "الضمان الصحي",
+          "url": "https://www.chi.gov.sa",
+          "note": "التأمين الصحي للموظفين"
+        },
+        {
+          "name": "سمة SIMAH",
+          "url": "https://www.simah.com",
+          "note": "التقرير الائتماني"
+        },
+        {
+          "name": "فرص",
+          "url": "https://furas.momah.gov.sa",
+          "note": "فرص الاستثمار البلدي والعقاري الحكومية"
+        }
+      ]
+    },
+    {
+      "id": "business-licensing",
+      "title": "تأسيس المنشآت والتراخيص",
+      "icon": "ti-file-certificate",
+      "sites": [
+        {
+          "name": "المركز السعودي للأعمال",
+          "short": "مركز الأعمال",
+          "url": "https://business.sa"
+        },
+        {
+          "name": "وزارة التجارة",
+          "url": "https://mc.gov.sa"
+        },
+        {
+          "name": "وزارة الاستثمار",
+          "url": "https://misa.gov.sa"
+        },
+        {
+          "name": "الهيئة السعودية للملكية الفكرية",
+          "short": "الملكية الفكرية",
+          "url": "https://www.saip.gov.sa"
+        },
+        {
+          "name": "اتحاد الغرف السعودية",
+          "short": "اتحاد الغرف",
+          "url": "https://fsc.org.sa"
+        },
+        {
+          "name": "هيئة الزكاة والضريبة والجمارك",
+          "short": "الزكاة والجمارك",
+          "url": "https://zatca.gov.sa"
+        },
+        {
+          "name": "بلدي",
+          "url": "https://balady.gov.sa"
+        },
+        {
+          "name": "الدفاع المدني",
+          "url": "https://998.gov.sa"
+        },
+        {
+          "name": "هيئة الغذاء والدواء",
+          "short": "الغذاء والدواء",
+          "url": "https://www.sfda.gov.sa"
+        },
+        {
+          "name": "سابر",
+          "url": "https://saber.sa"
+        },
+        {
+          "name": "إيجار Ejar",
+          "url": "https://www.ejar.sa",
+          "note": "توثيق عقود الإيجار"
+        },
+        {
+          "name": "هيئة المواصفات والمقاييس SASO",
+          "short": "SASO",
+          "url": "https://www.saso.gov.sa",
+          "note": "المواصفات والمطابقة"
+        },
+        {
+          "name": "وزارة الصناعة والثروة المعدنية",
+          "short": "وزارة الصناعة",
+          "url": "https://mim.gov.sa",
+          "note": "الترخيص الصناعي"
+        },
+        {
+          "name": "صندوق التنمية الصناعية SIDF",
+          "short": "SIDF",
+          "url": "https://www.sidf.gov.sa",
+          "note": "تمويل المشاريع الصناعية"
+        },
+        {
+          "name": "هيئة السوق المالية CMA",
+          "short": "السوق المالية",
+          "url": "https://cma.org.sa",
+          "note": "الشركات والطرح في السوق"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "title": "التعليم",
+      "icon": "ti-school",
+      "sites": [
+        {
+          "name": "منصة مدرستي",
+          "url": "https://madrasati.sa"
+        },
+        {
+          "name": "نظام نور",
+          "url": "https://noor.moe.gov.sa"
+        },
+        {
+          "name": "منصة عين",
+          "url": "https://ien.edu.sa"
+        },
+        {
+          "name": "نون أكاديمي",
+          "url": "https://www.noonacademy.com"
+        },
+        {
+          "name": "أكاديمية طويق",
+          "url": "https://tuwaiq.edu.sa"
+        },
+        {
+          "name": "اختبار STEP",
+          "url": "https://www.etec.gov.sa"
+        },
+        {
+          "name": "إدراك Edraak",
+          "url": "https://www.edraak.org"
+        },
+        {
+          "name": "رواق Rwaq",
+          "url": "https://www.rwaq.org"
+        },
+        {
+          "name": "نفهم Nafham",
+          "url": "https://www.nafham.com"
+        },
+        {
+          "name": "دروب Doroob",
+          "url": "https://doroob.sa"
+        },
+        {
+          "name": "منصة المستقبل FutureX",
+          "short": "FutureX",
+          "url": "https://futurex.sa"
+        },
+        {
+          "name": "أبو عمر للإنجلش EduLexo",
+          "short": "EduLexo أبو عمر",
+          "url": "https://edulexo.com"
+        },
+        {
+          "name": "Duolingo",
+          "url": "https://www.duolingo.com"
+        },
+        {
+          "name": "ELSA Speak",
+          "url": "https://elsaspeak.com"
+        },
+        {
+          "name": "VOA Learning English",
+          "short": "VOA English",
+          "url": "https://learningenglish.voanews.com"
+        },
+        {
+          "name": "Cambly",
+          "url": "https://www.cambly.com"
+        },
+        {
+          "name": "Verbling",
+          "url": "https://verbling.com"
+        },
+        {
+          "name": "Cambridge Dictionary",
+          "short": "Cambridge",
+          "url": "https://dictionary.cambridge.org"
+        },
+        {
+          "name": "Oxford Learner's Dictionaries",
+          "short": "Oxford",
+          "url": "https://www.oxfordlearnersdictionaries.com"
+        },
+        {
+          "name": "YouGlish",
+          "url": "https://youglish.com"
+        }
+      ]
+    },
+    {
+      "id": "productivity",
+      "title": "أدوات تنظيم الوقت والمهام",
+      "icon": "ti-checklist",
+      "sites": [
+        {
+          "name": "Todoist",
+          "url": "https://todoist.com"
+        },
+        {
+          "name": "Microsoft To Do",
+          "short": "To Do",
+          "url": "https://to-do.office.com",
+          "note": "مجاني"
+        },
+        {
+          "name": "TickTick",
+          "url": "https://ticktick.com",
+          "note": "مهام + تقويم + بومودورو"
+        },
+        {
+          "name": "Google Tasks",
+          "url": "https://tasks.google.com",
+          "note": "مجاني، داخل Gmail والتقويم"
+        },
+        {
+          "name": "Any.do",
+          "url": "https://www.any.do"
+        },
+        {
+          "name": "Trello",
+          "url": "https://trello.com",
+          "note": "لوحات وبطاقات"
+        },
+        {
+          "name": "Asana",
+          "url": "https://asana.com"
+        },
+        {
+          "name": "ClickUp",
+          "url": "https://clickup.com"
+        },
+        {
+          "name": "Notion",
+          "url": "https://www.notion.com",
+          "note": "مهام وملاحظات وقواعد بيانات"
+        },
+        {
+          "name": "monday.com",
+          "url": "https://monday.com"
+        },
+        {
+          "name": "Google Calendar",
+          "short": "تقويم Google",
+          "url": "https://calendar.google.com"
+        },
+        {
+          "name": "Outlook Calendar",
+          "short": "تقويم Outlook",
+          "url": "https://outlook.live.com/calendar"
+        },
+        {
+          "name": "Calendly",
+          "url": "https://calendly.com",
+          "note": "حجز مواعيد معك بدون مراسلات"
+        },
+        {
+          "name": "Forest",
+          "url": "https://www.forestapp.cc",
+          "note": "يساعدك تبتعد عن الجوال"
+        },
+        {
+          "name": "Pomofocus",
+          "url": "https://pomofocus.io",
+          "note": "مؤقّت بومودورو مجاني"
+        },
+        {
+          "name": "Toggl Track",
+          "url": "https://toggl.com/track",
+          "note": "تتبّع وقتك على كل مهمة"
+        },
+        {
+          "name": "RescueTime",
+          "url": "https://www.rescuetime.com",
+          "note": "يقيس وين يروح وقتك على الجهاز"
+        },
+        {
+          "name": "Google Keep",
+          "url": "https://keep.google.com",
+          "note": "مجاني"
+        },
+        {
+          "name": "Microsoft OneNote",
+          "short": "OneNote",
+          "url": "https://www.onenote.com",
+          "note": "مجاني"
+        },
+        {
+          "name": "Evernote",
+          "url": "https://evernote.com"
+        },
+        {
+          "name": "Obsidian",
+          "url": "https://obsidian.md",
+          "note": "ملاحظات محفوظة على جهازك"
+        }
+      ]
+    },
+    {
+      "id": "search-email",
+      "title": "البحث والبريد الإلكتروني",
+      "icon": "ti-mail",
+      "sites": [
+        {
+          "name": "Google",
+          "url": "https://www.google.com"
+        },
+        {
+          "name": "Bing",
+          "url": "https://www.bing.com"
+        },
+        {
+          "name": "Yahoo",
+          "url": "https://www.yahoo.com"
+        },
+        {
+          "name": "DuckDuckGo",
+          "url": "https://duckduckgo.com"
+        },
+        {
+          "name": "Yandex",
+          "url": "https://yandex.com"
+        },
+        {
+          "name": "Brave Search",
+          "url": "https://search.brave.com"
+        },
+        {
+          "name": "Gmail",
+          "url": "https://mail.google.com"
+        },
+        {
+          "name": "Outlook",
+          "url": "https://outlook.com"
+        },
+        {
+          "name": "Yahoo Mail",
+          "url": "https://mail.yahoo.com"
+        },
+        {
+          "name": "iCloud Mail",
+          "url": "https://www.icloud.com/mail"
+        }
+      ]
+    },
+    {
+      "id": "telecom-utilities",
+      "title": "الاتصالات والمرافق",
+      "icon": "ti-bolt",
+      "sites": [
+        {
+          "name": "السعودية للطاقة (الكهرباء)",
+          "url": "https://www.se.com.sa"
+        },
+        {
+          "name": "شركة المياه الوطنية",
+          "short": "المياه الوطنية",
+          "url": "https://www.nwc.com.sa"
+        },
+        {
+          "name": "stc",
+          "url": "https://www.stc.com.sa"
+        },
+        {
+          "name": "موبايلي Mobily",
+          "short": "موبايلي",
+          "url": "https://www.mobily.com.sa"
+        },
+        {
+          "name": "زين Zain",
+          "url": "https://sa.zain.com"
+        },
+        {
+          "name": "سلام Salam",
+          "url": "https://salam.sa"
+        },
+        {
+          "name": "فيرجن موبايل Virgin Mobile",
+          "short": "فيرجن موبايل",
+          "url": "https://www.virginmobile.sa"
+        },
+        {
+          "name": "ليبارا Lebara",
+          "url": "https://www.lebara.sa"
+        },
+        {
+          "name": "ريد بُل موبايل Red Bull MOBILE",
+          "short": "ريد بُل موبايل",
+          "url": "https://www.redbullmobile.sa",
+          "note": "باقات جوال مسبقة ومفوترة الدفع"
+        },
+        {
+          "name": "قو للاتصالات GO",
+          "short": "قو للاتصالات",
+          "url": "https://www.go.com.sa",
+          "note": "إنترنت منزلي وألياف وخدمات أعمال"
+        },
+        {
+          "name": "هيئة الاتصالات والفضاء والتقنية",
+          "short": "هيئة الاتصالات",
+          "url": "https://www.cst.gov.sa"
+        },
+        {
+          "name": "غازكو (شركة الغاز والتصنيع الأهلية)",
+          "short": "غازكو",
+          "url": "https://www.gasco.com.sa"
+        },
+        {
+          "name": "الهيئة السعودية لتنظيم الكهرباء",
+          "short": "هيئة الكهرباء",
+          "url": "https://www.sera.gov.sa"
+        },
+        {
+          "name": "سداد SADAD",
+          "url": "https://www.sadad.com"
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "title": "البنوك السعودية والخليجية",
+      "icon": "ti-building-bank",
+      "sites": [
+        {
+          "name": "البنك الأهلي السعودي SNB",
+          "short": "الأهلي SNB",
+          "url": "https://www.alahli.com"
+        },
+        {
+          "name": "مصرف الراجحي",
+          "url": "https://www.alrajhibank.com.sa"
+        },
+        {
+          "name": "بنك الرياض",
+          "url": "https://www.riyadbank.com"
+        },
+        {
+          "name": "البنك السعودي الأول SAB",
+          "short": "الأول SAB",
+          "url": "https://www.sab.com"
+        },
+        {
+          "name": "البنك السعودي الفرنسي",
+          "short": "الفرنسي",
+          "url": "https://www.alfransi.com.sa"
+        },
+        {
+          "name": "البنك العربي الوطني ANB",
+          "short": "العربي ANB",
+          "url": "https://www.anb.com.sa"
+        },
+        {
+          "name": "مصرف الإنماء",
+          "url": "https://www.alinma.com"
+        },
+        {
+          "name": "بنك البلاد",
+          "url": "https://www.bankalbilad.com"
+        },
+        {
+          "name": "بنك الجزيرة",
+          "url": "https://www.bankaljazira.com"
+        },
+        {
+          "name": "البنك السعودي للاستثمار SAIB",
+          "short": "الاستثمار SAIB",
+          "url": "https://www.saib.com.sa"
+        },
+        {
+          "name": "بنك إس تي سي STC Bank",
+          "short": "STC Bank",
+          "url": "https://www.stcbank.com.sa"
+        },
+        {
+          "name": "بنك دال 360 D360",
+          "short": "D360",
+          "url": "https://d360.com"
+        },
+        {
+          "name": "برق Barq",
+          "url": "https://barq.com"
+        },
+        {
+          "name": "ميم - بنك الخليج الدولي GIB",
+          "short": "ميم GIB",
+          "url": "https://www.gib.com"
+        },
+        {
+          "name": "بنك الإمارات دبي الوطني Emirates NBD",
+          "short": "الإمارات دبي",
+          "url": "https://www.emiratesnbd.com.sa"
+        },
+        {
+          "name": "بنك أبوظبي الأول FAB",
+          "short": "أبوظبي الأول",
+          "url": "https://www.bankfab.com"
+        },
+        {
+          "name": "بنك الكويت الوطني NBK",
+          "short": "الكويت الوطني",
+          "url": "https://www.nbk.com"
+        },
+        {
+          "name": "بنك قطر الوطني QNB",
+          "short": "قطر الوطني",
+          "url": "https://www.qnb.com"
+        },
+        {
+          "name": "بنك البحرين الوطني NBB",
+          "short": "البحرين الوطني",
+          "url": "https://www.nbbonline.com"
+        },
+        {
+          "name": "بنك مسقط",
+          "url": "https://www.bankmuscat.com"
+        }
+      ]
+    },
+    {
+      "id": "global-sites",
+      "title": "مواقع عالمية",
+      "icon": "ti-world",
+      "sites": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://www.wikipedia.org"
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com"
+        },
+        {
+          "name": "Google Maps",
+          "url": "https://maps.google.com"
+        },
+        {
+          "name": "Google Translate",
+          "short": "Translate",
+          "url": "https://translate.google.com"
+        },
+        {
+          "name": "Google Drive",
+          "url": "https://drive.google.com"
+        },
+        {
+          "name": "OneDrive",
+          "url": "https://onedrive.live.com"
+        },
+        {
+          "name": "Dropbox",
+          "url": "https://www.dropbox.com"
+        },
+        {
+          "name": "Zoom",
+          "url": "https://zoom.us"
+        },
+        {
+          "name": "Microsoft Teams",
+          "short": "Teams",
+          "url": "https://teams.microsoft.com"
+        }
+      ]
+    },
+    {
+      "id": "airlines-trains",
+      "title": "شركات الطيران والقطارات",
+      "icon": "ti-plane",
+      "sites": [
+        {
+          "name": "الخطوط السعودية Saudia",
+          "short": "السعودية Saudia",
+          "url": "https://www.saudia.com"
+        },
+        {
+          "name": "طيران ناس flynas",
+          "short": "طيران ناس",
+          "url": "https://www.flynas.com"
+        },
+        {
+          "name": "طيران أديل flyadeal",
+          "short": "طيران أديل",
+          "url": "https://www.flyadeal.com"
+        },
+        {
+          "name": "طيران الرياض Riyadh Air",
+          "short": "طيران الرياض",
+          "url": "https://www.riyadhair.com"
+        },
+        {
+          "name": "Emirates",
+          "url": "https://www.emirates.com"
+        },
+        {
+          "name": "Qatar Airways",
+          "url": "https://www.qatarairways.com"
+        },
+        {
+          "name": "Etihad",
+          "url": "https://www.etihad.com"
+        },
+        {
+          "name": "flydubai",
+          "url": "https://www.flydubai.com"
+        },
+        {
+          "name": "الخطوط الحديدية السعودية SAR",
+          "short": "سار SAR",
+          "url": "https://www.sar.com.sa"
+        },
+        {
+          "name": "قطار الحرمين",
+          "url": "https://www.hhr.sa"
+        }
+      ]
+    },
+    {
+      "id": "travel-booking",
+      "title": "منصات حجز طيران وسفر",
+      "icon": "ti-ticket",
+      "sites": [
+        {
+          "name": "Google Flights",
+          "url": "https://www.google.com/travel/flights"
+        },
+        {
+          "name": "Skyscanner",
+          "url": "https://www.skyscanner.net"
+        },
+        {
+          "name": "Kayak",
+          "url": "https://www.kayak.com"
+        },
+        {
+          "name": "Momondo",
+          "url": "https://www.momondo.com"
+        },
+        {
+          "name": "Kiwi.com",
+          "url": "https://www.kiwi.com"
+        },
+        {
+          "name": "المسافر Almosafer",
+          "short": "المسافر",
+          "url": "https://www.almosafer.com"
+        },
+        {
+          "name": "فلاي إن Flyin",
+          "url": "https://www.flyin.com"
+        },
+        {
+          "name": "ويقو Wego",
+          "url": "https://www.wego.com"
+        },
+        {
+          "name": "رحلات Rehlat",
+          "url": "https://www.rehlat.com"
+        },
+        {
+          "name": "لومي Lumi",
+          "url": "https://lumirental.com"
+        }
+      ]
+    },
+    {
+      "id": "hotels",
+      "title": "منصات فنادق وسكن",
+      "icon": "ti-bed",
+      "sites": [
+        {
+          "name": "Booking.com",
+          "url": "https://www.booking.com"
+        },
+        {
+          "name": "Agoda",
+          "url": "https://www.agoda.com"
+        },
+        {
+          "name": "Hotels.com",
+          "url": "https://www.hotels.com"
+        },
+        {
+          "name": "Expedia",
+          "url": "https://www.expedia.com"
+        },
+        {
+          "name": "Trivago",
+          "url": "https://www.trivago.com"
+        },
+        {
+          "name": "Airbnb",
+          "url": "https://www.airbnb.com"
+        },
+        {
+          "name": "Vrbo",
+          "url": "https://www.vrbo.com"
+        },
+        {
+          "name": "جاذر إن Gathern",
+          "short": "جاذر إن",
+          "url": "https://gathern.co"
+        }
+      ]
+    },
+    {
+      "id": "stores",
+      "title": "أشهر المتاجر",
+      "icon": "ti-shopping-bag",
+      "sites": [
+        {
+          "name": "أمازون السعودية",
+          "url": "https://www.amazon.sa"
+        },
+        {
+          "name": "نون Noon",
+          "url": "https://www.noon.com/saudi-ar"
+        },
+        {
+          "name": "Amazon (أمريكا)",
+          "short": "Amazon أمريكا",
+          "url": "https://www.amazon.com"
+        },
+        {
+          "name": "AliExpress",
+          "url": "https://www.aliexpress.com"
+        },
+        {
+          "name": "Temu",
+          "url": "https://www.temu.com"
+        },
+        {
+          "name": "SHEIN",
+          "url": "https://www.shein.com"
+        },
+        {
+          "name": "eBay",
+          "url": "https://www.ebay.com"
+        },
+        {
+          "name": "Trendyol",
+          "url": "https://www.trendyol.com/ar"
+        },
+        {
+          "name": "حراج",
+          "url": "https://haraj.com.sa"
+        },
+        {
+          "name": "مستعمل",
+          "url": "https://mstaml.com"
+        },
+        {
+          "name": "السوق المفتوح",
+          "url": "https://sa.opensooq.com"
+        },
+        {
+          "name": "سوم Soum",
+          "url": "https://soum.sa"
+        },
+        {
+          "name": "عقار",
+          "url": "https://sa.aqar.fm"
+        },
+        {
+          "name": "سيارة Syarah",
+          "url": "https://syarah.com"
+        },
+        {
+          "name": "موتري Motory",
+          "url": "https://ksa.motory.com/ar/"
+        },
+        {
+          "name": "نمشي Namshi",
+          "url": "https://www.namshi.com/saudi-ar/"
+        },
+        {
+          "name": "نايس ون Nice One",
+          "short": "نايس ون",
+          "url": "https://niceonesa.com"
+        },
+        {
+          "name": "قولدن سنت Golden Scent",
+          "short": "قولدن سنت",
+          "url": "https://www.goldenscent.com"
+        },
+        {
+          "name": "النهدي",
+          "url": "https://www.nahdionline.com"
+        },
+        {
+          "name": "الدواء",
+          "url": "https://www.al-dawaa.com"
+        },
+        {
+          "name": "iHerb",
+          "url": "https://sa.iherb.com"
+        },
+        {
+          "name": "ممزورلد Mumzworld",
+          "short": "ممزورلد",
+          "url": "https://www.mumzworld.com/sa-ar"
+        },
+        {
+          "name": "IKEA",
+          "url": "https://www.ikea.com/sa/ar/"
+        },
+        {
+          "name": "أبيات Abyat",
+          "url": "https://www.abyat.com"
+        },
+        {
+          "name": "جرير Jarir",
+          "url": "https://www.jarir.com"
+        },
+        {
+          "name": "إكسترا eXtra",
+          "url": "https://www.extra.com"
+        },
+        {
+          "name": "Apple",
+          "url": "https://www.apple.com/sa-ar/"
+        },
+        {
+          "name": "Samsung",
+          "url": "https://www.samsung.com/sa/"
+        },
+        {
+          "name": "هواوي Huawei",
+          "url": "https://consumer.huawei.com/sa/"
+        },
+        {
+          "name": "شاومي Xiaomi",
+          "url": "https://www.mi.com/sa/"
+        },
+        {
+          "name": "إنفيني آرك",
+          "url": "https://www.infiniarc.com/ar"
+        },
+        {
+          "name": "ساكو SACO",
+          "url": "https://www.saco.sa"
+        }
+      ]
+    },
+    {
+      "id": "groceries",
+      "title": "بقالة وهايبرماركت",
+      "icon": "ti-shopping-cart",
+      "sites": [
+        {
+          "name": "نينجا Ninja",
+          "url": "https://ananinja.com"
+        },
+        {
+          "name": "هنقرستيشن ماركت",
+          "short": "هنقر ماركت",
+          "url": "https://hungerstation.com"
+        },
+        {
+          "name": "نون مينتس noon Minutes",
+          "short": "نون مينتس",
+          "url": "https://www.noon.com/saudi-ar"
+        },
+        {
+          "name": "نعناع Nana",
+          "url": "https://www.nana.sa"
+        },
+        {
+          "name": "أسواق التميمي",
+          "url": "https://www.tamimimarkets.com"
+        },
+        {
+          "name": "الدانوب Danube",
+          "short": "الدانوب",
+          "url": "https://www.danube.sa"
+        },
+        {
+          "name": "بنده Panda",
+          "url": "https://www.panda.com.sa"
+        },
+        {
+          "name": "كارفور السعودية",
+          "short": "كارفور",
+          "url": "https://www.carrefourksa.com"
+        },
+        {
+          "name": "لولو هايبرماركت",
+          "short": "لولو",
+          "url": "https://gcc.luluhypermarket.com/en-sa/"
+        }
+      ]
+    },
+    {
+      "id": "shipping-customs",
+      "title": "شركات الشحن والجمارك",
+      "icon": "ti-truck-delivery",
+      "sites": [
+        {
+          "name": "سبل SPL",
+          "url": "https://splonline.com.sa"
+        },
+        {
+          "name": "سمسا SMSA",
+          "url": "https://www.smsaexpress.com"
+        },
+        {
+          "name": "ناقل Naqel",
+          "url": "https://www.naqelexpress.com"
+        },
+        {
+          "name": "أي مكان AyMakan",
+          "short": "أي مكان",
+          "url": "https://aymakan.com.sa"
+        },
+        {
+          "name": "أوتو OTO",
+          "url": "https://www.tryoto.com"
+        },
+        {
+          "name": "طرود Torod",
+          "url": "https://torod.co"
+        },
+        {
+          "name": "منصة فسح",
+          "url": "https://zatca.fasah.sa"
+        },
+        {
+          "name": "هيئة الزكاة والضريبة والجمارك",
+          "short": "الزكاة والجمارك",
+          "url": "https://zatca.gov.sa"
+        },
+        {
+          "name": "الهيئة العامة للنقل",
+          "short": "هيئة النقل",
+          "url": "https://www.tga.gov.sa"
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "توصيل الطلبات",
+      "icon": "ti-motorbike",
+      "sites": [
+        {
+          "name": "مرسول Mrsool",
+          "url": "https://mrsool.co"
+        },
+        {
+          "name": "هنقرستيشن HungerStation",
+          "short": "هنقرستيشن",
+          "url": "https://hungerstation.com"
+        },
+        {
+          "name": "جاهز Jahez",
+          "url": "https://www.jahez.net"
+        },
+        {
+          "name": "نينجا Ninja",
+          "url": "https://ananinja.com"
+        },
+        {
+          "name": "ذا شفز The Chefz",
+          "short": "ذا شفز",
+          "url": "https://thechefz.co"
+        },
+        {
+          "name": "طلبات Talabat",
+          "url": "https://www.talabat.com"
+        },
+        {
+          "name": "كالو Calo",
+          "url": "https://calo.app"
+        }
+      ]
+    },
+    {
+      "id": "tourism-events",
+      "title": "السياحة والفعاليات",
+      "icon": "ti-beach",
+      "sites": [
+        {
+          "name": "روح السعودية Visit Saudi",
+          "short": "روح السعودية",
+          "url": "https://www.visitsaudi.com"
+        },
+        {
+          "name": "نسك Nusuk",
+          "url": "https://www.nusuk.sa"
+        },
+        {
+          "name": "ويبوك Webook",
+          "url": "https://webook.com"
+        },
+        {
+          "name": "GetYourGuide",
+          "url": "https://www.getyourguide.com"
+        },
+        {
+          "name": "Viator",
+          "url": "https://www.viator.com"
+        },
+        {
+          "name": "Klook",
+          "url": "https://www.klook.com"
+        },
+        {
+          "name": "Tripadvisor",
+          "url": "https://www.tripadvisor.com"
+        }
+      ]
+    },
+    {
+      "id": "programming",
+      "title": "البرمجة وتطوير المواقع",
+      "icon": "ti-code",
+      "sites": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com",
+          "note": "تحفظ فيه الكود ونسخه، وتنشر منه"
+        },
+        {
+          "name": "GitLab",
+          "url": "https://gitlab.com",
+          "note": "بديل لـ GitHub، فيه أدوات نشر تلقائي مدمجة"
+        },
+        {
+          "name": "MDN Web Docs",
+          "url": "https://developer.mozilla.org",
+          "note": "المرجع الرسمي لأي سؤال عن HTML وCSS وJavaScript"
+        },
+        {
+          "name": "W3Schools",
+          "url": "https://www.w3schools.com",
+          "note": "أمثلة سريعة وسهلة لما تبغى تتذكر طريقة كتابة شي"
+        },
+        {
+          "name": "Stack Overflow",
+          "url": "https://stackoverflow.com",
+          "note": "غالبًا أي خطأ يطلع لك، أحد سأل عنه قبلك وانحلّ"
+        },
+        {
+          "name": "VS Code",
+          "url": "https://code.visualstudio.com",
+          "note": "المحرر اللي تكتب فيه الكود"
+        },
+        {
+          "name": "Git",
+          "url": "https://git-scm.com",
+          "note": "يحفظ تاريخ تعديلاتك، وترجع لأي نسخة قديمة"
+        },
+        {
+          "name": "Can I use",
+          "url": "https://caniuse.com",
+          "note": "تعرف منه إذا الميزة تشتغل على كل المتصفحات قبل ما تستخدمها"
+        },
+        {
+          "name": "PageSpeed Insights",
+          "short": "PageSpeed",
+          "url": "https://pagespeed.web.dev",
+          "note": "يفحص سرعة موقعك ويقول لك وش تصلّح"
+        },
+        {
+          "name": "Google Fonts",
+          "url": "https://fonts.google.com",
+          "note": "خطوط مجانية، فيها خطوط عربية"
+        },
+        {
+          "name": "Font Awesome",
+          "url": "https://fontawesome.com",
+          "note": "أيقونات جاهزة لأي موقع"
+        },
+        {
+          "name": "Squoosh",
+          "url": "https://squoosh.app",
+          "note": "يضغط الصور عشان الموقع يصير أسرع"
+        },
+        {
+          "name": "Coolors",
+          "url": "https://coolors.co",
+          "note": "يساعدك تختار ألوان متناسقة للتصميم"
+        }
+      ]
+    }
+  ]
+}

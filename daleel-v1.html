@@ -1,0 +1,1452 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ماجد | دليل المواقع</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3/dist/tabler-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F4EE; --card:#FFFFFF; --text:#142420; --muted:#5F6B64;
+  --border:#D5D8D0; --border-soft:#E6E8E1; --main:#23766F; --main-dark:#1A5C56;
+  --main-soft:#E3EFED; --head:#23766F; --head-text:#FFFFFF; --pill:#ECEDE6; --pill-text:#3E4A44;
+  --radius:14px;
+}
+[data-theme="dark"]{
+  --bg:#121816; --card:#1B2321; --text:#E8EEEB; --muted:#9AA8A2;
+  --border:#34433F; --border-soft:#3A4A46; --main:#3FA399; --main-dark:#2E8A80;
+  --main-soft:#1F3532; --head:#1E4D48; --head-text:#E8EEEB; --pill:#26302D; --pill-text:#C9D3CF;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font-family:Tajawal,system-ui,sans-serif;background:var(--bg);color:var(--text);font-size:16px;line-height:1.5}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 16px}
+header{background:var(--head);color:var(--head-text)}
+.hbar{display:flex;align-items:center;gap:16px;padding:12px 16px;flex-wrap:wrap}
+.logo{font-size:24px;font-weight:700;letter-spacing:0}
+.search{position:relative;flex:1;min-width:240px;display:flex;gap:6px}
+.search input{flex:1;min-width:0;font-family:inherit;font-size:15px;padding:9px 14px;border:1px solid var(--border);border-radius:10px;background:var(--card);color:var(--text)}
+.search button{font-family:inherit;font-size:15px;padding:9px 18px;border:0;border-radius:10px;background:#142420;color:#fff;cursor:pointer}
+[data-theme="dark"] .search button{background:var(--main)}
+.sugg{position:absolute;top:100%;right:0;left:0;margin-top:4px;background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:10px;list-style:none;padding:4px;display:none;z-index:10;max-height:320px;overflow:auto}
+.sugg li a{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:8px}
+.sugg li a:hover,.sugg li a:focus{background:var(--main-soft)}
+.sugg .sec{color:var(--muted);font-size:13px;margin-inline-start:auto}
+.sugg .none{padding:8px 10px;color:var(--muted)}
+.info{display:flex;gap:14px;align-items:center}
+.tm{font-size:30px;font-weight:700;line-height:1;white-space:nowrap}
+.tm{direction:rtl;display:flex;align-items:baseline}
+#time{direction:ltr;unicode-bidi:isolate}
+.tm small{font-size:20px;font-weight:700;margin-inline-start:4px}
+.dt #hijri{font-size:17px}
+.dt #greg{direction:ltr;text-align:right}
+.dt{display:flex;flex-direction:column;line-height:1.35;padding-inline-start:14px;border-inline-start:1px solid rgba(255,255,255,.35);font-size:15px;font-weight:700;white-space:nowrap}
+.wt{display:flex;align-items:center;gap:6px;padding-inline-start:14px;border-inline-start:1px solid rgba(255,255,255,.35);white-space:nowrap}
+.wt i{font-size:26px}.wt b{font-size:22px;font-weight:700}.wt span{font-size:14px}
+.theme{background:transparent;border:1px solid rgba(255,255,255,.5);color:var(--head-text);border-radius:10px;width:38px;height:38px;font-size:18px;cursor:pointer}
+main{padding:20px 0 30px}
+h2{font-size:18px;font-weight:700;margin:6px 0 12px}
+.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-bottom:24px}
+.tile{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:10px;font-size:15px;font-weight:500}
+.tile:hover,.tile:focus{border-color:var(--main)}
+.sep{border:0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);height:4px;margin:0 0 24px}
+.toph{text-align:center}
+.top .tiles{margin-bottom:0}
+.top{margin:18px 0 24px}
+.top-b{background:var(--main-soft);border-radius:16px;padding:12px 14px 14px}
+.top-b .toph{color:var(--main-dark);margin-top:0}
+[data-theme="dark"] .top-b .toph{color:#CFE7E3}
+.top-c .toph{display:flex;align-items:center;gap:12px}
+.top-c .toph::before,.top-c .toph::after{content:"";flex:1;border-top:1px solid var(--border-soft)}
+.top-c .toph span{background:var(--main-soft);color:var(--main-dark);padding:4px 20px;border-radius:16px}
+[data-theme="dark"] .top-c .toph span{color:#8FD3CA}
+[data-theme="dark"] .top-c .toph::before,[data-theme="dark"] .top-c .toph::after{border-color:#2A3532}
+.fav{width:20px;height:20px;border-radius:5px;flex-shrink:0;background:var(--main-soft)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:14px}
+.chead{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.cic{width:30px;height:30px;border-radius:8px;background:var(--main-soft);color:var(--main);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.chead h3{font-size:17px;font-weight:700;margin:0;flex:1}
+.links{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:38px;align-content:start;gap:6px;min-height:calc(5 * 38px + 4 * 6px)}
+.link{display:flex;align-items:center;gap:7px;border:1px solid var(--border-soft);border-radius:9px;padding:6px 8px;font-size:14px;font-weight:500;height:38px;min-width:0}
+.link span,.tile span{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.fl{display:inline-flex;align-items:center;justify-content:center;color:var(--main);font-size:11px;font-weight:700}
+.link:hover,.link:focus{border-color:var(--main);background:var(--main-soft)}
+.link .fav{width:16px;height:16px;border-radius:4px}
+.pager{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px;padding-top:10px;border-top:1px solid var(--border-soft);color:var(--muted);font-size:13px}
+.nums{display:flex;gap:5px}
+.nums button{font-family:inherit;min-width:28px;height:28px;border:0;border-radius:7px;background:var(--pill);color:var(--pill-text);font-size:13px;font-weight:500;cursor:pointer}
+.nums button[aria-current="true"]{background:var(--main);color:#fff}
+footer{color:var(--muted);font-size:14px;padding:22px 16px 26px;text-align:center}
+footer a{margin:0 8px;display:inline-block;padding:3px 0}
+.stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:30px 0 14px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:8px 16px;display:flex;align-items:center;gap:8px;font-size:14px}
+.stat b{font-size:18px;color:var(--main);font-weight:700}
+.stat i{color:var(--main);font-size:18px}
+.stat .sh{display:none}
+.flinks{border-top:1px solid var(--border-soft);padding-top:12px;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px}
+.flinks a{margin:0}
+:focus-visible{outline:2px solid var(--main);outline-offset:2px}
+.ai{background:var(--card);border:1.5px solid var(--main);border-radius:14px;padding:14px;margin-bottom:24px}
+.aih{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.aih h3{margin:0;font-size:17px;font-weight:700;flex:1}
+.badge{background:var(--main);color:#fff;border-radius:7px;font-size:12px;font-weight:500;padding:2px 9px}
+[data-theme="dark"] .badge{color:#0F2421}
+.ailink{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--border-soft);border-radius:8px;padding:4px 9px;font-size:14px;font-weight:500;height:30px;white-space:nowrap}
+.ailink:hover,.ailink:focus{border-color:var(--main);background:var(--main-soft)}
+.ailink .fav{width:16px;height:16px;border-radius:4px}
+.airow{display:flex;align-items:flex-start;gap:12px;padding:8px 0;border-top:1px solid var(--border-soft)}
+.aih+.airow{border-top:0}
+.airow .lb{flex:0 0 118px;background:var(--main-soft);color:var(--main);font-weight:700;border-radius:8px;padding:4px 8px;text-align:center;font-size:14px;height:30px;line-height:22px}
+.airow .ls{flex:1;display:flex;flex-wrap:wrap;gap:6px 8px;max-height:30px;overflow:hidden;min-width:0}
+.airow.open .ls{max-height:none}
+.more,.allbtn{flex-shrink:0;background:none;border:0;color:var(--main);font-weight:700;font-family:inherit;cursor:pointer;font-size:14px;padding:5px 4px}
+.allbtn{display:none;width:100%;border-top:1px solid var(--border-soft);margin-top:4px;padding-top:10px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:14px;align-items:start}
+.layout .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.side .sg{font-size:14px;font-weight:700;color:var(--main);margin:12px 0 6px}
+.side .sg:first-of-type{margin-top:4px}
+.side .sl{display:grid;grid-template-columns:1fr;gap:5px}
+.side .ailink{width:100%}
+@media (max-width:1100px){.layout{grid-template-columns:1fr}.layout .side{order:-1;margin-bottom:0}.side .sl{grid-template-columns:repeat(3,minmax(0,1fr))}.side.col .grp:nth-of-type(n+4){display:none}.side .allbtn{display:block}}
+@media (max-width:760px){.layout .cards{grid-template-columns:1fr}}
+@media (max-width:600px){
+  .airow{flex-direction:column;gap:6px}.airow .lb{flex:none;align-self:flex-start;min-width:110px}
+  .airow .ls{max-height:66px;width:100%}.airow .more{align-self:flex-start;padding-top:0}
+  .rows.col .airow:nth-of-type(n+5){display:none}.rows .allbtn{display:block}
+  .side .sl{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media (max-width:1100px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:760px){.cards{grid-template-columns:1fr}}
+@media (max-width:600px){
+  .hbar{gap:10px}.logo{font-size:21px;flex:1}.search{order:3;flex-basis:100%}
+  .info{order:4;flex-basis:100%;justify-content:space-between;gap:10px}.tm{font-size:26px}.dt{font-size:14px}.dt #hijri{font-size:16px}.dt,.wt{padding-inline-start:10px}
+  .cards{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .tile{flex-direction:column;justify-content:center;text-align:center;font-size:13px;padding:8px 4px;gap:4px}
+  .nums button{min-width:36px;height:36px;font-size:14px}
+  .stats{flex-direction:column;align-items:stretch}.stat{justify-content:center}.stat .lg{display:none}.stat .sh{display:inline}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#">ماجد</a>
+    <div class="search" role="search">
+      <input id="q" type="search" placeholder="ابحث عن موقع في الدليل" aria-label="ابحث عن موقع" autocomplete="off">
+      <button id="qb" type="button">بحث</button>
+      <ul class="sugg" id="sugg"></ul>
+    </div>
+    <div class="info" aria-live="polite">
+      <div class="tm"><span id="time"></span><small id="ampm"></small></div>
+      <div class="dt"><span id="hijri"></span><span id="greg"></span></div>
+      <div class="wt" id="weather" hidden><i id="wIcon" class="ti ti-sun" aria-hidden="true"></i><b id="wTemp"></b><span id="wText"></span></div>
+    </div>
+    <button class="theme" id="theme" type="button" aria-label="الوضع الليلي">☾</button>
+  </div>
+</header>
+<main class="wrap">
+  <section class="top top-c"><h2 class="toph"><span>الأكثر زيارة</span></h2>
+  <div class="tiles" id="tiles"></div></section>
+  <hr class="sep">
+  <div class="cards" id="cards"></div>
+</main>
+<footer class="wrap">
+  <div class="stats">
+    <div class="stat" id="visits" hidden><i class="ti ti-eye" aria-hidden="true"></i><span class="lg">إجمالي الزيارات منذ الإطلاق</span><span class="sh">إجمالي الزيارات</span> <b id="visitsN"></b></div>
+    <div class="stat"><i class="ti ti-link" aria-hidden="true"></i><span class="lg">عدد المواقع في الدليل</span><span class="sh">عدد المواقع</span> <b id="sitesN"></b></div>
+  </div>
+  <div class="flinks"><a href="#">تواصل معنا</a><a href="#">أبلغ عن رابط لا يعمل</a><a href="#">سياسة الخصوصية</a><a href="#">إخلاء المسؤولية</a></div>
+  <div style="margin-top:6px;font-size:12px">الشعارات والأسماء ملك لأصحابها، والدليل لا يتبع أي جهة منها.</div>
+</footer>
+<script>
+const DATA=[
+ {
+  "t": "حكومية للأفراد",
+  "s": [
+   {
+    "n": "أبشر",
+    "u": "https://www.absher.sa/wps/portal/individuals"
+   },
+   {
+    "n": "وزارة الداخلية",
+    "u": "https://www.moi.gov.sa"
+   },
+   {
+    "n": "النفاذ الوطني الموحد (نفاذ)",
+    "u": "https://www.iam.gov.sa",
+    "d": "نفاذ"
+   },
+   {
+    "n": "توكلنا",
+    "u": "https://tawakkalna.sdaia.gov.sa"
+   },
+   {
+    "n": "ناجز",
+    "u": "https://najiz.sa"
+   },
+   {
+    "n": "حساب المواطن",
+    "u": "https://ca.gov.sa"
+   },
+   {
+    "n": "صحتي (وزارة الصحة)",
+    "u": "https://www.moh.gov.sa",
+    "d": "صحتي"
+   },
+   {
+    "n": "التأمينات الاجتماعية",
+    "u": "https://www.gosi.gov.sa",
+    "d": "التأمينات"
+   },
+   {
+    "n": "جدارات",
+    "u": "https://jadarat.sa"
+   },
+   {
+    "n": "سكني",
+    "u": "https://sakani.sa"
+   },
+   {
+    "n": "هيئة تقويم التعليم (قياس)",
+    "u": "https://www.etec.gov.sa",
+    "d": "قياس"
+   },
+   {
+    "n": "مساند",
+    "u": "https://musaned.com.sa"
+   }
+  ],
+  "i": "ti-id"
+ },
+ {
+  "t": "أصحاب المنشآت",
+  "s": [
+   {
+    "n": "قوى",
+    "u": "https://qiwa.sa"
+   },
+   {
+    "n": "مدد",
+    "u": "https://mudad.com.sa"
+   },
+   {
+    "n": "التأمينات الاجتماعية",
+    "u": "https://www.gosi.gov.sa",
+    "d": "التأمينات"
+   },
+   {
+    "n": "مقيم",
+    "u": "https://muqeem.sa"
+   },
+   {
+    "n": "أبشر أعمال",
+    "u": "https://www.absher.sa/wps/portal/business"
+   },
+   {
+    "n": "وزارة الموارد البشرية",
+    "u": "https://hrsd.gov.sa",
+    "d": "الموارد البشرية"
+   },
+   {
+    "n": "منشآت",
+    "u": "https://monshaat.gov.sa"
+   },
+   {
+    "n": "كفالة",
+    "u": "https://kafalah.gov.sa"
+   },
+   {
+    "n": "بنك التنمية الاجتماعية",
+    "u": "https://www.sdb.gov.sa",
+    "d": "بنك التنمية"
+   },
+   {
+    "n": "هدف",
+    "u": "https://www.hrdf.org.sa"
+   },
+   {
+    "n": "اعتماد",
+    "u": "https://etimad.sa"
+   },
+   {
+    "n": "ناجز",
+    "u": "https://najiz.sa"
+   },
+   {
+    "n": "العنوان الوطني (سبل)",
+    "u": "https://splonline.com.sa",
+    "d": "العنوان الوطني"
+   },
+   {
+    "n": "سلة Salla",
+    "u": "https://salla.sa",
+    "note": "إنشاء متجر إلكتروني"
+   },
+   {
+    "n": "زد Zid",
+    "u": "https://zid.sa",
+    "note": "إنشاء متجر إلكتروني"
+   },
+   {
+    "n": "قيود Qoyod",
+    "u": "https://www.qoyod.com",
+    "note": "محاسبة متوافقة مع الفوترة الإلكترونية"
+   },
+   {
+    "n": "دفترة Daftra",
+    "u": "https://www.daftra.com",
+    "note": "محاسبة وفواتير وإدارة"
+   },
+   {
+    "n": "مجلس الضمان الصحي",
+    "u": "https://www.chi.gov.sa",
+    "d": "الضمان الصحي",
+    "note": "التأمين الصحي للموظفين"
+   },
+   {
+    "n": "سمة SIMAH",
+    "u": "https://www.simah.com",
+    "note": "التقرير الائتماني"
+   },
+   {
+    "n": "فرص",
+    "u": "https://furas.momah.gov.sa",
+    "note": "فرص الاستثمار البلدي والعقاري الحكومية"
+   }
+  ],
+  "i": "ti-users"
+ },
+ {
+  "t": "تأسيس المنشآت والتراخيص",
+  "s": [
+   {
+    "n": "المركز السعودي للأعمال",
+    "u": "https://business.sa",
+    "d": "مركز الأعمال"
+   },
+   {
+    "n": "وزارة التجارة",
+    "u": "https://mc.gov.sa"
+   },
+   {
+    "n": "وزارة الاستثمار",
+    "u": "https://misa.gov.sa"
+   },
+   {
+    "n": "الهيئة السعودية للملكية الفكرية",
+    "u": "https://www.saip.gov.sa",
+    "d": "الملكية الفكرية"
+   },
+   {
+    "n": "اتحاد الغرف السعودية",
+    "u": "https://fsc.org.sa",
+    "d": "اتحاد الغرف"
+   },
+   {
+    "n": "هيئة الزكاة والضريبة والجمارك",
+    "u": "https://zatca.gov.sa",
+    "d": "الزكاة والجمارك"
+   },
+   {
+    "n": "بلدي",
+    "u": "https://balady.gov.sa"
+   },
+   {
+    "n": "الدفاع المدني",
+    "u": "https://998.gov.sa"
+   },
+   {
+    "n": "هيئة الغذاء والدواء",
+    "u": "https://www.sfda.gov.sa",
+    "d": "الغذاء والدواء"
+   },
+   {
+    "n": "سابر",
+    "u": "https://saber.sa"
+   },
+   {
+    "n": "إيجار Ejar",
+    "u": "https://www.ejar.sa",
+    "note": "توثيق عقود الإيجار"
+   },
+   {
+    "n": "هيئة المواصفات والمقاييس SASO",
+    "u": "https://www.saso.gov.sa",
+    "d": "SASO",
+    "note": "المواصفات والمطابقة"
+   },
+   {
+    "n": "وزارة الصناعة والثروة المعدنية",
+    "u": "https://mim.gov.sa",
+    "d": "وزارة الصناعة",
+    "note": "الترخيص الصناعي"
+   },
+   {
+    "n": "صندوق التنمية الصناعية SIDF",
+    "u": "https://www.sidf.gov.sa",
+    "d": "SIDF",
+    "note": "تمويل المشاريع الصناعية"
+   },
+   {
+    "n": "هيئة السوق المالية CMA",
+    "u": "https://cma.org.sa",
+    "d": "السوق المالية",
+    "note": "الشركات والطرح في السوق"
+   }
+  ],
+  "i": "ti-file-certificate"
+ },
+ {
+  "t": "التعليم",
+  "s": [
+   {
+    "n": "منصة مدرستي",
+    "u": "https://madrasati.sa"
+   },
+   {
+    "n": "نظام نور",
+    "u": "https://noor.moe.gov.sa"
+   },
+   {
+    "n": "منصة عين",
+    "u": "https://ien.edu.sa"
+   },
+   {
+    "n": "نون أكاديمي",
+    "u": "https://www.noonacademy.com"
+   },
+   {
+    "n": "أكاديمية طويق",
+    "u": "https://tuwaiq.edu.sa"
+   },
+   {
+    "n": "اختبار STEP",
+    "u": "https://www.etec.gov.sa"
+   },
+   {
+    "n": "إدراك Edraak",
+    "u": "https://www.edraak.org"
+   },
+   {
+    "n": "رواق Rwaq",
+    "u": "https://www.rwaq.org"
+   },
+   {
+    "n": "نفهم Nafham",
+    "u": "https://www.nafham.com"
+   },
+   {
+    "n": "دروب Doroob",
+    "u": "https://doroob.sa"
+   },
+   {
+    "n": "منصة المستقبل FutureX",
+    "u": "https://futurex.sa",
+    "d": "FutureX"
+   },
+   {
+    "n": "أبو عمر للإنجلش EduLexo",
+    "d": "EduLexo أبو عمر",
+    "u": "https://edulexo.com"
+   },
+   {
+    "n": "Duolingo",
+    "u": "https://www.duolingo.com"
+   },
+   {
+    "n": "ELSA Speak",
+    "u": "https://elsaspeak.com"
+   },
+   {
+    "n": "VOA Learning English",
+    "d": "VOA English",
+    "u": "https://learningenglish.voanews.com"
+   },
+   {
+    "n": "Cambly",
+    "u": "https://www.cambly.com"
+   },
+   {
+    "n": "Verbling",
+    "u": "https://verbling.com"
+   },
+   {
+    "n": "Cambridge Dictionary",
+    "d": "Cambridge",
+    "u": "https://dictionary.cambridge.org"
+   },
+   {
+    "n": "Oxford Learner's Dictionaries",
+    "d": "Oxford",
+    "u": "https://www.oxfordlearnersdictionaries.com"
+   },
+   {
+    "n": "YouGlish",
+    "u": "https://youglish.com"
+   }
+  ],
+  "i": "ti-school"
+ },
+ {
+  "t": "أدوات تنظيم الوقت والمهام",
+  "i": "ti-checklist",
+  "s": [
+   {
+    "n": "Todoist",
+    "u": "https://todoist.com"
+   },
+   {
+    "n": "Microsoft To Do",
+    "u": "https://to-do.office.com",
+    "note": "مجاني",
+    "d": "To Do"
+   },
+   {
+    "n": "TickTick",
+    "u": "https://ticktick.com",
+    "note": "مهام + تقويم + بومودورو"
+   },
+   {
+    "n": "Google Tasks",
+    "u": "https://tasks.google.com",
+    "note": "مجاني، داخل Gmail والتقويم"
+   },
+   {
+    "n": "Any.do",
+    "u": "https://www.any.do"
+   },
+   {
+    "n": "Trello",
+    "u": "https://trello.com",
+    "note": "لوحات وبطاقات"
+   },
+   {
+    "n": "Asana",
+    "u": "https://asana.com"
+   },
+   {
+    "n": "ClickUp",
+    "u": "https://clickup.com"
+   },
+   {
+    "n": "Notion",
+    "u": "https://www.notion.com",
+    "note": "مهام وملاحظات وقواعد بيانات"
+   },
+   {
+    "n": "monday.com",
+    "u": "https://monday.com"
+   },
+   {
+    "n": "Google Calendar",
+    "u": "https://calendar.google.com",
+    "d": "تقويم Google"
+   },
+   {
+    "n": "Outlook Calendar",
+    "u": "https://outlook.live.com/calendar",
+    "d": "تقويم Outlook"
+   },
+   {
+    "n": "Calendly",
+    "u": "https://calendly.com",
+    "note": "حجز مواعيد معك بدون مراسلات"
+   },
+   {
+    "n": "Forest",
+    "u": "https://www.forestapp.cc",
+    "note": "يساعدك تبتعد عن الجوال"
+   },
+   {
+    "n": "Pomofocus",
+    "u": "https://pomofocus.io",
+    "note": "مؤقّت بومودورو مجاني"
+   },
+   {
+    "n": "Toggl Track",
+    "u": "https://toggl.com/track",
+    "note": "تتبّع وقتك على كل مهمة"
+   },
+   {
+    "n": "RescueTime",
+    "u": "https://www.rescuetime.com",
+    "note": "يقيس وين يروح وقتك على الجهاز"
+   },
+   {
+    "n": "Google Keep",
+    "u": "https://keep.google.com",
+    "note": "مجاني"
+   },
+   {
+    "n": "Microsoft OneNote",
+    "u": "https://www.onenote.com",
+    "note": "مجاني",
+    "d": "OneNote"
+   },
+   {
+    "n": "Evernote",
+    "u": "https://evernote.com"
+   },
+   {
+    "n": "Obsidian",
+    "u": "https://obsidian.md",
+    "note": "ملاحظات محفوظة على جهازك"
+   }
+  ]
+ },
+ {
+  "t": "البحث والبريد الإلكتروني",
+  "s": [
+   {
+    "n": "Google",
+    "u": "https://www.google.com"
+   },
+   {
+    "n": "Bing",
+    "u": "https://www.bing.com"
+   },
+   {
+    "n": "Yahoo",
+    "u": "https://www.yahoo.com"
+   },
+   {
+    "n": "DuckDuckGo",
+    "u": "https://duckduckgo.com"
+   },
+   {
+    "n": "Yandex",
+    "u": "https://yandex.com"
+   },
+   {
+    "n": "Brave Search",
+    "u": "https://search.brave.com"
+   },
+   {
+    "n": "Gmail",
+    "u": "https://mail.google.com"
+   },
+   {
+    "n": "Outlook",
+    "u": "https://outlook.com"
+   },
+   {
+    "n": "Yahoo Mail",
+    "u": "https://mail.yahoo.com"
+   },
+   {
+    "n": "iCloud Mail",
+    "u": "https://www.icloud.com/mail"
+   }
+  ],
+  "i": "ti-mail"
+ },
+ {
+  "t": "الاتصالات والمرافق",
+  "s": [
+   {
+    "n": "السعودية للطاقة (الكهرباء)",
+    "u": "https://www.se.com.sa"
+   },
+   {
+    "n": "شركة المياه الوطنية",
+    "u": "https://www.nwc.com.sa",
+    "d": "المياه الوطنية"
+   },
+   {
+    "n": "stc",
+    "u": "https://www.stc.com.sa"
+   },
+   {
+    "n": "موبايلي Mobily",
+    "u": "https://www.mobily.com.sa",
+    "d": "موبايلي"
+   },
+   {
+    "n": "زين Zain",
+    "u": "https://sa.zain.com"
+   },
+   {
+    "n": "سلام Salam",
+    "u": "https://salam.sa"
+   },
+   {
+    "n": "فيرجن موبايل Virgin Mobile",
+    "u": "https://www.virginmobile.sa",
+    "d": "فيرجن موبايل"
+   },
+   {
+    "n": "ليبارا Lebara",
+    "u": "https://www.lebara.sa"
+   },
+   {
+    "n": "ريد بُل موبايل Red Bull MOBILE",
+    "u": "https://www.redbullmobile.sa",
+    "d": "ريد بُل موبايل",
+    "note": "باقات جوال مسبقة ومفوترة الدفع"
+   },
+   {
+    "n": "قو للاتصالات GO",
+    "u": "https://www.go.com.sa",
+    "d": "قو للاتصالات",
+    "note": "إنترنت منزلي وألياف وخدمات أعمال"
+   },
+   {
+    "n": "هيئة الاتصالات والفضاء والتقنية",
+    "u": "https://www.cst.gov.sa",
+    "d": "هيئة الاتصالات"
+   },
+   {
+    "n": "غازكو (شركة الغاز والتصنيع الأهلية)",
+    "u": "https://www.gasco.com.sa",
+    "d": "غازكو"
+   },
+   {
+    "n": "الهيئة السعودية لتنظيم الكهرباء",
+    "u": "https://www.sera.gov.sa",
+    "d": "هيئة الكهرباء"
+   },
+   {
+    "n": "سداد SADAD",
+    "u": "https://www.sadad.com"
+   }
+  ],
+  "i": "ti-bolt"
+ },
+ {
+  "t": "البنوك السعودية والخليجية",
+  "s": [
+   {
+    "n": "البنك الأهلي السعودي SNB",
+    "u": "https://www.alahli.com",
+    "d": "الأهلي SNB"
+   },
+   {
+    "n": "مصرف الراجحي",
+    "u": "https://www.alrajhibank.com.sa"
+   },
+   {
+    "n": "بنك الرياض",
+    "u": "https://www.riyadbank.com"
+   },
+   {
+    "n": "البنك السعودي الأول SAB",
+    "u": "https://www.sab.com",
+    "d": "الأول SAB"
+   },
+   {
+    "n": "البنك السعودي الفرنسي",
+    "u": "https://www.alfransi.com.sa",
+    "d": "الفرنسي"
+   },
+   {
+    "n": "البنك العربي الوطني ANB",
+    "u": "https://www.anb.com.sa",
+    "d": "العربي ANB"
+   },
+   {
+    "n": "مصرف الإنماء",
+    "u": "https://www.alinma.com"
+   },
+   {
+    "n": "بنك البلاد",
+    "u": "https://www.bankalbilad.com"
+   },
+   {
+    "n": "بنك الجزيرة",
+    "u": "https://www.bankaljazira.com"
+   },
+   {
+    "n": "البنك السعودي للاستثمار SAIB",
+    "u": "https://www.saib.com.sa",
+    "d": "الاستثمار SAIB"
+   },
+   {
+    "n": "بنك إس تي سي STC Bank",
+    "u": "https://www.stcbank.com.sa",
+    "d": "STC Bank"
+   },
+   {
+    "n": "بنك دال 360 D360",
+    "u": "https://d360.com",
+    "d": "D360"
+   },
+   {
+    "n": "برق Barq",
+    "u": "https://barq.com"
+   },
+   {
+    "n": "ميم - بنك الخليج الدولي GIB",
+    "u": "https://www.gib.com",
+    "d": "ميم GIB"
+   },
+   {
+    "n": "بنك الإمارات دبي الوطني Emirates NBD",
+    "u": "https://www.emiratesnbd.com.sa",
+    "d": "الإمارات دبي"
+   },
+   {
+    "n": "بنك أبوظبي الأول FAB",
+    "u": "https://www.bankfab.com",
+    "d": "أبوظبي الأول"
+   },
+   {
+    "n": "بنك الكويت الوطني NBK",
+    "u": "https://www.nbk.com",
+    "d": "الكويت الوطني"
+   },
+   {
+    "n": "بنك قطر الوطني QNB",
+    "u": "https://www.qnb.com",
+    "d": "قطر الوطني"
+   },
+   {
+    "n": "بنك البحرين الوطني NBB",
+    "u": "https://www.nbbonline.com",
+    "d": "البحرين الوطني"
+   },
+   {
+    "n": "بنك مسقط",
+    "u": "https://www.bankmuscat.com"
+   }
+  ],
+  "i": "ti-building-bank"
+ },
+ {
+  "t": "مواقع عالمية",
+  "s": [
+   {
+    "n": "YouTube",
+    "u": "https://www.youtube.com"
+   },
+   {
+    "n": "Wikipedia",
+    "u": "https://www.wikipedia.org"
+   },
+   {
+    "n": "Netflix",
+    "u": "https://www.netflix.com"
+   },
+   {
+    "n": "Google Maps",
+    "u": "https://maps.google.com"
+   },
+   {
+    "n": "Google Translate",
+    "u": "https://translate.google.com",
+    "d": "Translate"
+   },
+   {
+    "n": "Google Drive",
+    "u": "https://drive.google.com"
+   },
+   {
+    "n": "OneDrive",
+    "u": "https://onedrive.live.com"
+   },
+   {
+    "n": "Dropbox",
+    "u": "https://www.dropbox.com"
+   },
+   {
+    "n": "Zoom",
+    "u": "https://zoom.us"
+   },
+   {
+    "n": "Microsoft Teams",
+    "u": "https://teams.microsoft.com",
+    "d": "Teams"
+   }
+  ],
+  "i": "ti-world"
+ },
+ {
+  "t": "شركات الطيران والقطارات",
+  "s": [
+   {
+    "n": "الخطوط السعودية Saudia",
+    "u": "https://www.saudia.com",
+    "d": "السعودية Saudia"
+   },
+   {
+    "n": "طيران ناس flynas",
+    "u": "https://www.flynas.com",
+    "d": "طيران ناس"
+   },
+   {
+    "n": "طيران أديل flyadeal",
+    "u": "https://www.flyadeal.com",
+    "d": "طيران أديل"
+   },
+   {
+    "n": "طيران الرياض Riyadh Air",
+    "u": "https://www.riyadhair.com",
+    "d": "طيران الرياض"
+   },
+   {
+    "n": "Emirates",
+    "u": "https://www.emirates.com"
+   },
+   {
+    "n": "Qatar Airways",
+    "u": "https://www.qatarairways.com"
+   },
+   {
+    "n": "Etihad",
+    "u": "https://www.etihad.com"
+   },
+   {
+    "n": "flydubai",
+    "u": "https://www.flydubai.com"
+   },
+   {
+    "n": "الخطوط الحديدية السعودية SAR",
+    "u": "https://www.sar.com.sa",
+    "d": "سار SAR"
+   },
+   {
+    "n": "قطار الحرمين",
+    "u": "https://www.hhr.sa"
+   }
+  ],
+  "i": "ti-plane"
+ },
+ {
+  "t": "منصات حجز طيران وسفر",
+  "s": [
+   {
+    "n": "Google Flights",
+    "u": "https://www.google.com/travel/flights"
+   },
+   {
+    "n": "Skyscanner",
+    "u": "https://www.skyscanner.net"
+   },
+   {
+    "n": "Kayak",
+    "u": "https://www.kayak.com"
+   },
+   {
+    "n": "Momondo",
+    "u": "https://www.momondo.com"
+   },
+   {
+    "n": "Kiwi.com",
+    "u": "https://www.kiwi.com"
+   },
+   {
+    "n": "المسافر Almosafer",
+    "u": "https://www.almosafer.com",
+    "d": "المسافر"
+   },
+   {
+    "n": "فلاي إن Flyin",
+    "u": "https://www.flyin.com"
+   },
+   {
+    "n": "ويقو Wego",
+    "u": "https://www.wego.com"
+   },
+   {
+    "n": "رحلات Rehlat",
+    "u": "https://www.rehlat.com"
+   },
+   {
+    "n": "لومي Lumi",
+    "u": "https://lumirental.com"
+   }
+  ],
+  "i": "ti-ticket"
+ },
+ {
+  "t": "منصات فنادق وسكن",
+  "s": [
+   {
+    "n": "Booking.com",
+    "u": "https://www.booking.com"
+   },
+   {
+    "n": "Agoda",
+    "u": "https://www.agoda.com"
+   },
+   {
+    "n": "Hotels.com",
+    "u": "https://www.hotels.com"
+   },
+   {
+    "n": "Expedia",
+    "u": "https://www.expedia.com"
+   },
+   {
+    "n": "Trivago",
+    "u": "https://www.trivago.com"
+   },
+   {
+    "n": "Airbnb",
+    "u": "https://www.airbnb.com"
+   },
+   {
+    "n": "Vrbo",
+    "u": "https://www.vrbo.com"
+   },
+   {
+    "n": "جاذر إن Gathern",
+    "u": "https://gathern.co",
+    "d": "جاذر إن"
+   }
+  ],
+  "i": "ti-bed"
+ },
+ {
+  "t": "أشهر المتاجر",
+  "s": [
+   {
+    "n": "أمازون السعودية",
+    "u": "https://www.amazon.sa"
+   },
+   {
+    "n": "نون Noon",
+    "u": "https://www.noon.com/saudi-ar"
+   },
+   {
+    "n": "Amazon (أمريكا)",
+    "u": "https://www.amazon.com",
+    "d": "Amazon أمريكا"
+   },
+   {
+    "n": "AliExpress",
+    "u": "https://www.aliexpress.com"
+   },
+   {
+    "n": "Temu",
+    "u": "https://www.temu.com"
+   },
+   {
+    "n": "SHEIN",
+    "u": "https://www.shein.com"
+   },
+   {
+    "n": "eBay",
+    "u": "https://www.ebay.com"
+   },
+   {
+    "n": "Trendyol",
+    "u": "https://www.trendyol.com/ar"
+   },
+   {
+    "n": "حراج",
+    "u": "https://haraj.com.sa"
+   },
+   {
+    "n": "مستعمل",
+    "u": "https://mstaml.com"
+   },
+   {
+    "n": "السوق المفتوح",
+    "u": "https://sa.opensooq.com"
+   },
+   {
+    "n": "سوم Soum",
+    "u": "https://soum.sa"
+   },
+   {
+    "n": "عقار",
+    "u": "https://sa.aqar.fm"
+   },
+   {
+    "n": "سيارة Syarah",
+    "u": "https://syarah.com"
+   },
+   {
+    "n": "موتري Motory",
+    "u": "https://ksa.motory.com/ar/"
+   },
+   {
+    "n": "نمشي Namshi",
+    "u": "https://www.namshi.com/saudi-ar/"
+   },
+   {
+    "n": "نايس ون Nice One",
+    "u": "https://niceonesa.com",
+    "d": "نايس ون"
+   },
+   {
+    "n": "قولدن سنت Golden Scent",
+    "u": "https://www.goldenscent.com",
+    "d": "قولدن سنت"
+   },
+   {
+    "n": "النهدي",
+    "u": "https://www.nahdionline.com"
+   },
+   {
+    "n": "الدواء",
+    "u": "https://www.al-dawaa.com"
+   },
+   {
+    "n": "iHerb",
+    "u": "https://sa.iherb.com"
+   },
+   {
+    "n": "ممزورلد Mumzworld",
+    "u": "https://www.mumzworld.com/sa-ar",
+    "d": "ممزورلد"
+   },
+   {
+    "n": "IKEA",
+    "u": "https://www.ikea.com/sa/ar/"
+   },
+   {
+    "n": "أبيات Abyat",
+    "u": "https://www.abyat.com"
+   },
+   {
+    "n": "جرير Jarir",
+    "u": "https://www.jarir.com"
+   },
+   {
+    "n": "إكسترا eXtra",
+    "u": "https://www.extra.com"
+   },
+   {
+    "n": "Apple",
+    "u": "https://www.apple.com/sa-ar/"
+   },
+   {
+    "n": "Samsung",
+    "u": "https://www.samsung.com/sa/"
+   },
+   {
+    "n": "هواوي Huawei",
+    "u": "https://consumer.huawei.com/sa/"
+   },
+   {
+    "n": "شاومي Xiaomi",
+    "u": "https://www.mi.com/sa/"
+   },
+   {
+    "n": "إنفيني آرك",
+    "u": "https://www.infiniarc.com/ar"
+   },
+   {
+    "n": "ساكو SACO",
+    "u": "https://www.saco.sa"
+   }
+  ],
+  "i": "ti-shopping-bag"
+ },
+ {
+  "t": "بقالة وهايبرماركت",
+  "s": [
+   {
+    "n": "نينجا Ninja",
+    "u": "https://ananinja.com"
+   },
+   {
+    "n": "هنقرستيشن ماركت",
+    "u": "https://hungerstation.com",
+    "d": "هنقر ماركت"
+   },
+   {
+    "n": "نون مينتس noon Minutes",
+    "u": "https://www.noon.com/saudi-ar",
+    "d": "نون مينتس"
+   },
+   {
+    "n": "نعناع Nana",
+    "u": "https://www.nana.sa"
+   },
+   {
+    "n": "أسواق التميمي",
+    "u": "https://www.tamimimarkets.com"
+   },
+   {
+    "n": "الدانوب Danube",
+    "u": "https://www.danube.sa",
+    "d": "الدانوب"
+   },
+   {
+    "n": "بنده Panda",
+    "u": "https://www.panda.com.sa"
+   },
+   {
+    "n": "كارفور السعودية",
+    "u": "https://www.carrefourksa.com",
+    "d": "كارفور"
+   },
+   {
+    "n": "لولو هايبرماركت",
+    "u": "https://gcc.luluhypermarket.com/en-sa/",
+    "d": "لولو"
+   }
+  ],
+  "i": "ti-shopping-cart"
+ },
+ {
+  "t": "شركات الشحن والجمارك",
+  "s": [
+   {
+    "n": "سبل SPL",
+    "u": "https://splonline.com.sa"
+   },
+   {
+    "n": "سمسا SMSA",
+    "u": "https://www.smsaexpress.com"
+   },
+   {
+    "n": "ناقل Naqel",
+    "u": "https://www.naqelexpress.com"
+   },
+   {
+    "n": "أي مكان AyMakan",
+    "u": "https://aymakan.com.sa",
+    "d": "أي مكان"
+   },
+   {
+    "n": "أوتو OTO",
+    "u": "https://www.tryoto.com"
+   },
+   {
+    "n": "طرود Torod",
+    "u": "https://torod.co"
+   },
+   {
+    "n": "منصة فسح",
+    "u": "https://zatca.fasah.sa"
+   },
+   {
+    "n": "هيئة الزكاة والضريبة والجمارك",
+    "u": "https://zatca.gov.sa",
+    "d": "الزكاة والجمارك"
+   },
+   {
+    "n": "الهيئة العامة للنقل",
+    "u": "https://www.tga.gov.sa",
+    "d": "هيئة النقل"
+   }
+  ],
+  "i": "ti-truck-delivery"
+ },
+ {
+  "t": "توصيل الطلبات",
+  "s": [
+   {
+    "n": "مرسول Mrsool",
+    "u": "https://mrsool.co"
+   },
+   {
+    "n": "هنقرستيشن HungerStation",
+    "u": "https://hungerstation.com",
+    "d": "هنقرستيشن"
+   },
+   {
+    "n": "جاهز Jahez",
+    "u": "https://www.jahez.net"
+   },
+   {
+    "n": "نينجا Ninja",
+    "u": "https://ananinja.com"
+   },
+   {
+    "n": "ذا شفز The Chefz",
+    "u": "https://thechefz.co",
+    "d": "ذا شفز"
+   },
+   {
+    "n": "طلبات Talabat",
+    "u": "https://www.talabat.com"
+   },
+   {
+    "n": "كالو Calo",
+    "u": "https://calo.app"
+   }
+  ],
+  "i": "ti-motorbike"
+ },
+ {
+  "t": "السياحة والفعاليات",
+  "s": [
+   {
+    "n": "روح السعودية Visit Saudi",
+    "u": "https://www.visitsaudi.com",
+    "d": "روح السعودية"
+   },
+   {
+    "n": "نسك Nusuk",
+    "u": "https://www.nusuk.sa"
+   },
+   {
+    "n": "ويبوك Webook",
+    "u": "https://webook.com"
+   },
+   {
+    "n": "GetYourGuide",
+    "u": "https://www.getyourguide.com"
+   },
+   {
+    "n": "Viator",
+    "u": "https://www.viator.com"
+   },
+   {
+    "n": "Klook",
+    "u": "https://www.klook.com"
+   },
+   {
+    "n": "Tripadvisor",
+    "u": "https://www.tripadvisor.com"
+   }
+  ],
+  "i": "ti-beach"
+ },
+ {
+  "t": "البرمجة وتطوير المواقع",
+  "i": "ti-code",
+  "s": [
+   {
+    "n": "GitHub",
+    "u": "https://github.com",
+    "note": "تحفظ فيه الكود ونسخه، وتنشر منه"
+   },
+   {
+    "n": "GitLab",
+    "u": "https://gitlab.com",
+    "note": "بديل لـ GitHub، فيه أدوات نشر تلقائي مدمجة"
+   },
+   {
+    "n": "MDN Web Docs",
+    "u": "https://developer.mozilla.org",
+    "note": "المرجع الرسمي لأي سؤال عن HTML وCSS وJavaScript"
+   },
+   {
+    "n": "W3Schools",
+    "u": "https://www.w3schools.com",
+    "note": "أمثلة سريعة وسهلة لما تبغى تتذكر طريقة كتابة شي"
+   },
+   {
+    "n": "Stack Overflow",
+    "u": "https://stackoverflow.com",
+    "note": "غالبًا أي خطأ يطلع لك، أحد سأل عنه قبلك وانحلّ"
+   },
+   {
+    "n": "VS Code",
+    "u": "https://code.visualstudio.com",
+    "note": "المحرر اللي تكتب فيه الكود"
+   },
+   {
+    "n": "Git",
+    "u": "https://git-scm.com",
+    "note": "يحفظ تاريخ تعديلاتك، وترجع لأي نسخة قديمة"
+   },
+   {
+    "n": "Can I use",
+    "u": "https://caniuse.com",
+    "note": "تعرف منه إذا الميزة تشتغل على كل المتصفحات قبل ما تستخدمها"
+   },
+   {
+    "n": "PageSpeed Insights",
+    "u": "https://pagespeed.web.dev",
+    "note": "يفحص سرعة موقعك ويقول لك وش تصلّح",
+    "d": "PageSpeed"
+   },
+   {
+    "n": "Google Fonts",
+    "u": "https://fonts.google.com",
+    "note": "خطوط مجانية، فيها خطوط عربية"
+   },
+   {
+    "n": "Font Awesome",
+    "u": "https://fontawesome.com",
+    "note": "أيقونات جاهزة لأي موقع"
+   },
+   {
+    "n": "Squoosh",
+    "u": "https://squoosh.app",
+    "note": "يضغط الصور عشان الموقع يصير أسرع"
+   },
+   {
+    "n": "Coolors",
+    "u": "https://coolors.co",
+    "note": "يساعدك تختار ألوان متناسقة للتصميم"
+   }
+  ]
+ }
+];
+const TOP=["Booking.com","YouTube","Gmail","الخطوط السعودية Saudia","أبشر","أمازون السعودية","ChatGPT","Claude","Gemini","منصة مدرستي","مصرف الراجحي","نظام نور"];
+const PER=10;
+document.getElementById("sitesN").textContent=DATA.reduce((n,s)=>n+s.s.length,0).toLocaleString("en-US");
+const host=u=>{try{return new URL(u).hostname}catch(e){return ""}};
+const fav=u=>`https://www.google.com/s2/favicons?sz=32&domain=${host(u)}`;
+const el=(tag,attrs={},text)=>{const e=document.createElement(tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;return e};
+const all=[];DATA.forEach(sec=>sec.s.forEach(s=>all.push({...s,sec:sec.t})));
+function linkEl(s,cls,label){const a=el("a",{class:cls,href:s.u,target:"_blank",rel:"noopener",title:s.note?`${s.n}: ${s.note}`:s.n});const i=el("img",{class:"fav",src:fav(s.u),alt:"",loading:"lazy"});i.onerror=()=>{const f=el("span",{class:"fav fl"},(label||s.d||s.n).trim().charAt(0));i.replaceWith(f)};a.append(i,el("span",{},label||s.d||s.n));return a}
+const tiles=document.getElementById("tiles");
+const SHORT=["Booking","YouTube","Gmail","السعودية","أبشر","أمازون","ChatGPT","Claude","Gemini","مدرستي","الراجحي","نظام نور"];
+const pool=[...all,...[{"t": "محادثة", "s": [{"n": "ChatGPT", "u": "https://chatgpt.com"}, {"n": "Claude", "u": "https://claude.ai"}, {"n": "Gemini", "u": "https://gemini.google.com"}, {"n": "Microsoft Copilot", "u": "https://copilot.microsoft.com", "d": "Copilot"}, {"n": "Grok", "u": "https://grok.com"}, {"n": "DeepSeek", "u": "https://chat.deepseek.com"}, {"n": "Meta AI", "u": "https://www.meta.ai"}, {"n": "Le Chat (Mistral)", "u": "https://chat.mistral.ai", "d": "Le Chat"}, {"n": "Kimi", "u": "https://www.kimi.ai", "note": "قوي في الملفات الطويلة"}, {"n": "Qwen", "u": "https://qwen.ai", "note": "من Alibaba، ويدعم العربية جيداً"}, {"n": "GLM", "u": "https://chat.z.ai", "note": "من Z.ai"}, {"n": "Poe", "u": "https://poe.com", "note": "نماذج كثيرة في مكان واحد"}]}, {"t": "بحث", "s": [{"n": "Perplexity", "u": "https://www.perplexity.ai", "note": "بحث بإجابات ومصادر"}, {"n": "NotebookLM", "u": "https://notebooklm.google.com", "note": "تلخيص ملفاتك وسؤالها"}, {"n": "Consensus", "u": "https://consensus.app", "note": "أبحاث علمية"}, {"n": "Elicit", "u": "https://elicit.com", "note": "أبحاث علمية"}]}, {"t": "وكلاء", "s": [{"n": "Manus", "u": "https://manus.im", "note": "وكيل ينفذ مهام كاملة بنفسه"}, {"n": "Genspark", "u": "https://www.genspark.ai", "note": "وكيل بحث يصنع صفحات وعروضاً"}]}, {"t": "صور", "s": [{"n": "Midjourney", "u": "https://www.midjourney.com"}, {"n": "Leonardo", "u": "https://leonardo.ai"}, {"n": "Ideogram", "u": "https://ideogram.ai", "note": "ممتاز للنصوص داخل الصور"}, {"n": "Adobe Firefly", "u": "https://firefly.adobe.com"}, {"n": "Krea", "u": "https://www.krea.ai"}, {"n": "Recraft", "u": "https://www.recraft.ai", "note": "صور وشعارات ورسوم متجهة"}]}, {"t": "فيديو", "s": [{"n": "Runway", "u": "https://runwayml.com"}, {"n": "Sora (OpenAI)", "u": "https://sora.com", "d": "Sora"}, {"n": "Google Flow (Veo)", "u": "https://labs.google/flow", "d": "Google Flow"}, {"n": "Kling", "u": "https://klingai.com"}, {"n": "Pika", "u": "https://pika.art"}, {"n": "HeyGen", "u": "https://www.heygen.com", "note": "أفاتار متحدث"}, {"n": "Synthesia", "u": "https://www.synthesia.io", "note": "أفاتار متحدث"}, {"n": "CapCut", "u": "https://www.capcut.com", "note": "مونتاج"}, {"n": "Luma", "u": "https://lumalabs.ai", "note": "توليد فيديو (Dream Machine)"}]}, {"t": "صوت وموسيقى", "s": [{"n": "ElevenLabs", "u": "https://elevenlabs.io", "note": "تحويل النص لصوت ودبلجة"}, {"n": "Suno", "u": "https://suno.com", "note": "توليد أغانٍ وموسيقى"}, {"n": "Udio", "u": "https://www.udio.com", "note": "توليد موسيقى"}]}, {"t": "برمجة ومواقع", "s": [{"n": "Cursor", "u": "https://cursor.com"}, {"n": "GitHub Copilot", "u": "https://github.com/features/copilot"}, {"n": "Lovable", "u": "https://lovable.dev", "note": "بناء مواقع بالوصف"}, {"n": "Bolt", "u": "https://bolt.new"}, {"n": "Replit", "u": "https://replit.com"}, {"n": "v0 (Vercel)", "u": "https://v0.app", "d": "v0"}, {"n": "OpenRouter", "u": "https://openrouter.ai", "note": "للمطورين: مئات النماذج بمفتاح واحد"}, {"n": "Ollama", "u": "https://ollama.com", "note": "تشغيل النماذج على جهازك، ويحتاج تثبيت"}]}, {"t": "عروض وتصميم", "s": [{"n": "Gamma", "u": "https://gamma.app"}, {"n": "Canva", "u": "https://www.canva.com"}, {"n": "Napkin", "u": "https://www.napkin.ai", "note": "رسوم توضيحية من النص"}]}, {"t": "كتابة وإنتاجية", "s": [{"n": "DeepL", "u": "https://www.deepl.com", "note": "ترجمة"}, {"n": "Grammarly", "u": "https://www.grammarly.com", "note": "تدقيق إنجليزي"}, {"n": "Otter", "u": "https://otter.ai", "note": "تفريغ الاجتماعات"}, {"n": "Notion AI", "u": "https://www.notion.com/product/ai"}]}, {"t": "الأتمتة", "s": [{"n": "Zapier", "u": "https://zapier.com", "note": "الأشهر والأسهل، يربط آلاف التطبيقات ببعض بدون برمجة"}, {"n": "Make", "u": "https://www.make.com", "note": "يشبه Zapier، بس بمخطط بصري، وغالبًا أرخص"}, {"n": "n8n", "u": "https://n8n.io", "note": "مفتوح المصدر، تقدر تثبّته على سيرفرك مجانًا، ويناسب المطورين"}, {"n": "Power Automate", "u": "https://powerautomate.microsoft.com", "note": "من مايكروسوفت، يناسب اللي يستخدمون Office وOutlook"}, {"n": "IFTTT", "u": "https://ifttt.com", "note": "بسيط، لأتمتة الأشياء الشخصية والأجهزة الذكية"}, {"n": "Pipedream", "u": "https://pipedream.com", "note": "للمطورين، تكتب فيه كود داخل خطوات الأتمتة"}]}].flatMap(g=>g.s)];
+TOP.forEach((n,k)=>{const s=pool.find(x=>x.n===n);if(s)tiles.append(linkEl(s,"tile",SHORT[k]))});
+const cards=document.getElementById("cards");
+DATA.forEach(sec=>{
+  const card=el("section",{class:"card"});
+  const h=el("div",{class:"chead"});const ic=el("span",{class:"cic","aria-hidden":"true"});ic.append(el("i",{class:"ti "+sec.i}));h.append(ic,el("h3",{},sec.t));card.append(h);
+  const links=el("div",{class:"links"});card.append(links);
+  const pages=Math.ceil(sec.s.length/PER);
+  const pager=el("div",{class:"pager"});pager.append(el("span",{},`إجمالي الروابط: ${sec.s.length}`));
+  const nums=el("div",{class:"nums"});
+  function show(p){links.replaceChildren(...sec.s.slice(p*PER,p*PER+PER).map(s=>linkEl(s,"link")));nums.querySelectorAll("button").forEach((b,i)=>b.setAttribute("aria-current",i===p?"true":"false"))}
+  if(pages>1){for(let i=0;i<pages;i++){const b=el("button",{type:"button","aria-label":`الصفحة ${i+1}`},String(i+1));b.onclick=()=>show(i);nums.append(b)}}
+  pager.append(nums);card.append(pager);cards.append(card);show(0);
+});
+
+const AI=[{"t": "محادثة", "s": [{"n": "ChatGPT", "u": "https://chatgpt.com"}, {"n": "Claude", "u": "https://claude.ai"}, {"n": "Gemini", "u": "https://gemini.google.com"}, {"n": "Microsoft Copilot", "u": "https://copilot.microsoft.com", "d": "Copilot"}, {"n": "Grok", "u": "https://grok.com"}, {"n": "DeepSeek", "u": "https://chat.deepseek.com"}, {"n": "Meta AI", "u": "https://www.meta.ai"}, {"n": "Le Chat (Mistral)", "u": "https://chat.mistral.ai", "d": "Le Chat"}, {"n": "Kimi", "u": "https://www.kimi.ai", "note": "قوي في الملفات الطويلة"}, {"n": "Qwen", "u": "https://qwen.ai", "note": "من Alibaba، ويدعم العربية جيداً"}, {"n": "GLM", "u": "https://chat.z.ai", "note": "من Z.ai"}, {"n": "Poe", "u": "https://poe.com", "note": "نماذج كثيرة في مكان واحد"}]}, {"t": "بحث", "s": [{"n": "Perplexity", "u": "https://www.perplexity.ai", "note": "بحث بإجابات ومصادر"}, {"n": "NotebookLM", "u": "https://notebooklm.google.com", "note": "تلخيص ملفاتك وسؤالها"}, {"n": "Consensus", "u": "https://consensus.app", "note": "أبحاث علمية"}, {"n": "Elicit", "u": "https://elicit.com", "note": "أبحاث علمية"}]}, {"t": "وكلاء", "s": [{"n": "Manus", "u": "https://manus.im", "note": "وكيل ينفذ مهام كاملة بنفسه"}, {"n": "Genspark", "u": "https://www.genspark.ai", "note": "وكيل بحث يصنع صفحات وعروضاً"}]}, {"t": "صور", "s": [{"n": "Midjourney", "u": "https://www.midjourney.com"}, {"n": "Leonardo", "u": "https://leonardo.ai"}, {"n": "Ideogram", "u": "https://ideogram.ai", "note": "ممتاز للنصوص داخل الصور"}, {"n": "Adobe Firefly", "u": "https://firefly.adobe.com"}, {"n": "Krea", "u": "https://www.krea.ai"}, {"n": "Recraft", "u": "https://www.recraft.ai", "note": "صور وشعارات ورسوم متجهة"}]}, {"t": "فيديو", "s": [{"n": "Runway", "u": "https://runwayml.com"}, {"n": "Sora (OpenAI)", "u": "https://sora.com", "d": "Sora"}, {"n": "Google Flow (Veo)", "u": "https://labs.google/flow", "d": "Google Flow"}, {"n": "Kling", "u": "https://klingai.com"}, {"n": "Pika", "u": "https://pika.art"}, {"n": "HeyGen", "u": "https://www.heygen.com", "note": "أفاتار متحدث"}, {"n": "Synthesia", "u": "https://www.synthesia.io", "note": "أفاتار متحدث"}, {"n": "CapCut", "u": "https://www.capcut.com", "note": "مونتاج"}, {"n": "Luma", "u": "https://lumalabs.ai", "note": "توليد فيديو (Dream Machine)"}]}, {"t": "صوت وموسيقى", "s": [{"n": "ElevenLabs", "u": "https://elevenlabs.io", "note": "تحويل النص لصوت ودبلجة"}, {"n": "Suno", "u": "https://suno.com", "note": "توليد أغانٍ وموسيقى"}, {"n": "Udio", "u": "https://www.udio.com", "note": "توليد موسيقى"}]}, {"t": "برمجة ومواقع", "s": [{"n": "Cursor", "u": "https://cursor.com"}, {"n": "GitHub Copilot", "u": "https://github.com/features/copilot"}, {"n": "Lovable", "u": "https://lovable.dev", "note": "بناء مواقع بالوصف"}, {"n": "Bolt", "u": "https://bolt.new"}, {"n": "Replit", "u": "https://replit.com"}, {"n": "v0 (Vercel)", "u": "https://v0.app", "d": "v0"}, {"n": "OpenRouter", "u": "https://openrouter.ai", "note": "للمطورين: مئات النماذج بمفتاح واحد"}, {"n": "Ollama", "u": "https://ollama.com", "note": "تشغيل النماذج على جهازك، ويحتاج تثبيت"}]}, {"t": "عروض وتصميم", "s": [{"n": "Gamma", "u": "https://gamma.app"}, {"n": "Canva", "u": "https://www.canva.com"}, {"n": "Napkin", "u": "https://www.napkin.ai", "note": "رسوم توضيحية من النص"}]}, {"t": "كتابة وإنتاجية", "s": [{"n": "DeepL", "u": "https://www.deepl.com", "note": "ترجمة"}, {"n": "Grammarly", "u": "https://www.grammarly.com", "note": "تدقيق إنجليزي"}, {"n": "Otter", "u": "https://otter.ai", "note": "تفريغ الاجتماعات"}, {"n": "Notion AI", "u": "https://www.notion.com/product/ai"}]}, {"t": "الأتمتة", "s": [{"n": "Zapier", "u": "https://zapier.com", "note": "الأشهر والأسهل، يربط آلاف التطبيقات ببعض بدون برمجة"}, {"n": "Make", "u": "https://www.make.com", "note": "يشبه Zapier، بس بمخطط بصري، وغالبًا أرخص"}, {"n": "n8n", "u": "https://n8n.io", "note": "مفتوح المصدر، تقدر تثبّته على سيرفرك مجانًا، ويناسب المطورين"}, {"n": "Power Automate", "u": "https://powerautomate.microsoft.com", "note": "من مايكروسوفت، يناسب اللي يستخدمون Office وOutlook"}, {"n": "IFTTT", "u": "https://ifttt.com", "note": "بسيط، لأتمتة الأشياء الشخصية والأجهزة الذكية"}, {"n": "Pipedream", "u": "https://pipedream.com", "note": "للمطورين، تكتب فيه كود داخل خطوات الأتمتة"}]}],VARIANT="rows";
+const aiTotal=AI.reduce((n,g)=>n+g.s.length,0);const AI_TITLE="منصات وأدوات الذكاء الاصطناعي AI";
+AI.forEach(g=>g.s.forEach(s=>all.push({...s,sec:AI_TITLE})));
+document.getElementById("sitesN").textContent=(DATA.reduce((n,s)=>n+s.s.length,0)+aiTotal).toLocaleString("en-US");
+function aiLink(s){const a=el("a",{class:"ailink",href:s.u,target:"_blank",rel:"noopener",title:s.note?`${s.n}: ${s.note}`:s.n});const i=el("img",{class:"fav",src:fav(s.u),alt:"",loading:"lazy"});i.onerror=()=>{i.replaceWith(el("span",{class:"fav fl"},(s.d||s.n).charAt(0)))};a.append(i,el("span",{},s.d||s.n));return a}
+function aiHead(box){const h=el("div",{class:"aih"});const ic=el("span",{class:"cic","aria-hidden":"true"});ic.append(el("i",{class:"ti ti-sparkles"}));h.append(ic,el("h3",{},AI_TITLE));box.append(h)}
+function aiTotalLine(box){const p=el("div",{class:"pager"});p.append(el("span",{},`إجمالي الروابط: ${aiTotal}`));box.append(p)}
+function allBtn(box,label){const b=el("button",{class:"allbtn",type:"button"},label);b.onclick=()=>{const c=box.classList.toggle("col");b.textContent=c?label:"إخفاء";if(!c)fitMore()};box.append(b)}
+function fitMore(){document.querySelectorAll(".airow").forEach(r=>{const ls=r.querySelector(".ls"),m=r.querySelector(".more");if(r.classList.contains("open")){m.hidden=false;return}m.hidden=!(ls.scrollHeight>ls.clientHeight+2)})}
+if(VARIANT==="rows"){
+  const box=el("section",{class:"ai rows col"});aiHead(box);
+  AI.forEach(g=>{const r=el("div",{class:"airow"});const ls=el("div",{class:"ls"});g.s.forEach(s=>ls.append(aiLink(s)));const m=el("button",{class:"more",type:"button"},"المزيد");m.onclick=()=>{const o=r.classList.toggle("open");m.textContent=o?"أقل":"المزيد"};r.append(el("span",{class:"lb"},g.t),ls,m);box.append(r)});
+  allBtn(box,"بقية التصنيفات");aiTotalLine(box);
+  cards.before(box);
+  fitMore();addEventListener("resize",fitMore);
+}
+if(VARIANT==="side"){
+  const box=el("aside",{class:"ai side col"});aiHead(box);
+  AI.forEach(g=>{const grp=el("div",{class:"grp"});grp.append(el("div",{class:"sg"},g.t));const sl=el("div",{class:"sl"});g.s.forEach(s=>sl.append(aiLink(s)));grp.append(sl);box.append(grp)});
+  allBtn(box,`عرض كل الأدوات (${aiTotal})`);aiTotalLine(box);
+  const lay=el("div",{class:"layout"});cards.before(lay);lay.append(cards,box);
+}
+const q=document.getElementById("q"),sugg=document.getElementById("sugg");
+function norm(t){return t.toLowerCase().replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي")}
+function search(){const v=norm(q.value.trim());sugg.replaceChildren();if(!v){sugg.style.display="none";return}
+  const seen=new Set();const r=all.filter(s=>(norm(s.n).includes(v)||norm(s.d||"").includes(v))&&!seen.has(s.u)&&seen.add(s.u)).slice(0,8);
+  if(!r.length){sugg.append(el("li",{class:"none"},"لا يوجد موقع بهذا الاسم في الدليل"))}
+  r.forEach(s=>{const li=el("li");const a=linkEl(s,"");a.append(el("span",{class:"sec"},s.sec));li.append(a);sugg.append(li)});
+  sugg.style.display="block"}
+q.addEventListener("input",search);document.getElementById("qb").onclick=search;
+document.addEventListener("click",e=>{if(!e.target.closest(".search"))sugg.style.display="none"});
+function clock(){const d=new Date();
+  const tp=new Intl.DateTimeFormat("en-US",{hour:"numeric",minute:"2-digit",hour12:true}).formatToParts(d);
+  document.getElementById("time").textContent=tp.filter(p=>p.type!=="dayPeriod").map(p=>p.value).join("").trim();
+  document.getElementById("ampm").textContent=(tp.find(p=>p.type==="dayPeriod")||{}).value||"";
+  document.getElementById("greg").textContent=d.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+  document.getElementById("hijri").textContent=new Intl.DateTimeFormat("ar-SA-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric"}).format(d)}
+clock();setInterval(clock,30000);
+const W={0:["صحو","ti-sun"],1:["صحو غالباً","ti-sun"],2:["غائم جزئياً","ti-cloud"],3:["غائم","ti-cloud"],45:["ضباب","ti-mist"],48:["ضباب","ti-mist"],51:["رذاذ","ti-cloud-rain"],53:["رذاذ","ti-cloud-rain"],55:["رذاذ","ti-cloud-rain"],61:["مطر","ti-cloud-rain"],63:["مطر","ti-cloud-rain"],65:["مطر غزير","ti-cloud-rain"],80:["زخات مطر","ti-cloud-rain"],81:["زخات مطر","ti-cloud-rain"],82:["زخات مطر","ti-cloud-rain"],95:["عاصفة رعدية","ti-cloud-storm"]};
+if(navigator.geolocation){navigator.geolocation.getCurrentPosition(p=>{
+  fetch(`https://api.open-meteo.com/v1/forecast?latitude=${p.coords.latitude.toFixed(2)}&longitude=${p.coords.longitude.toFixed(2)}&current=temperature_2m,weather_code`)
+  .then(r=>r.json()).then(j=>{const c=j.current;if(!c)return;const k=W[c.weather_code]||["","ti-temperature"];document.getElementById("wTemp").textContent=`${Math.round(c.temperature_2m)}°`;document.getElementById("wText").textContent=k[0];document.getElementById("wIcon").className="ti "+k[1];document.getElementById("weather").hidden=false}).catch(()=>{})
+},()=>{},{timeout:8000})}
+const th=document.getElementById("theme");
+function setTheme(t){document.documentElement.dataset.theme=t;th.textContent=t==="dark"?"☀":"☾";try{localStorage.setItem("theme",t)}catch(e){}}
+try{const s=localStorage.getItem("theme");if(s)setTheme(s)}catch(e){}
+th.onclick=()=>setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
+</script>
+</body>
+</html>
